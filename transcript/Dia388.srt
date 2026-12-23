@@ -1,2459 +1,2607 @@
 1
-00:00:00,416 --> 00:00:02,840
-Dia 388 de la Volta al Monapeu.
+00:00:00,448 --> 00:00:02,900
+Dia 388 de la Volta al Monapeu,
 
 2
-00:00:03,200 --> 00:00:04,080
-Mireu que tard és!
+00:00:03,020 --> 00:00:04,120
+mireu que tard és,
 
 3
-00:00:04,620 --> 00:00:05,320
-Que tard!
+00:00:04,340 --> 00:00:05,320
+que tard.
 
 4
-00:00:06,420 --> 00:00:07,340
+00:00:06,440 --> 00:00:07,380
 Jo no em poso a despertar
 
 5
-00:00:07,340 --> 00:00:08,720
+00:00:07,380 --> 00:00:08,740
 -ho, només faltaria.
 
 6
-00:00:10,020 --> 00:00:10,900
+00:00:10,060 --> 00:00:10,940
 I bueno,
 
 7
-00:00:11,000 --> 00:00:11,320
+00:00:11,040 --> 00:00:11,340
 doncs mira,
 
 8
-00:00:11,420 --> 00:00:14,100
+00:00:11,480 --> 00:00:14,140
 suposo que serà del tititi d'ahir.
 
 9
-00:00:15,160 --> 00:00:16,960
-M'he despertat tard un rato.
+00:00:15,540 --> 00:00:16,992
+M'he despertat tard, uns rats.
 
 10
-00:00:17,600 --> 00:00:18,960
+00:00:18,060 --> 00:00:18,980
 A començar forts,
 
 11
-00:00:19,080 --> 00:00:19,320
+00:00:19,140 --> 00:00:19,340
 ja està,
 
 12
-00:00:19,380 --> 00:00:20,160
-encara no he esmorzat,
+00:00:19,420 --> 00:00:20,440
+encara no he esmorzat he de dir.
 
 13
-00:00:20,200 --> 00:00:20,380
-he de dir.
+00:00:21,020 --> 00:00:23,160
+Un cafè i una cosa molt rara,
 
 14
-00:00:21,000 --> 00:00:23,120
-Un cafè i una cosa molt rara.
+00:00:23,940 --> 00:00:24,950
+m'han dit que això és com un sàndwich.
 
 15
-00:00:23,900 --> 00:00:24,910
-M'han dit que això és com un sàndwich.
-
-16
-00:00:26,840 --> 00:00:28,780
+00:00:26,980 --> 00:00:28,820
 no sembla pas un sànguig
 
-17
-00:00:28,780 --> 00:00:30,100
+16
+00:00:28,860 --> 00:00:30,140
 anem a provar-ho
 
-18
-00:00:30,820 --> 00:00:32,660
+17
+00:00:30,410 --> 00:00:32,700
 està calent, ho suco a la salsa aquesta
 
+18
+00:00:32,700 --> 00:00:34,820
+a veure, xerà dolç o salat?
+
 19
-00:00:32,660 --> 00:00:34,800
-a veure, serà dolç o salat?
+00:00:36,832 --> 00:00:38,520
+dolç i salat, de dues coses
 
 20
-00:00:36,800 --> 00:00:38,520
-dolç i salat, les dues coses
-
-21
-00:00:38,520 --> 00:00:39,560
+00:00:38,530 --> 00:00:39,580
 no està mal, eh?
 
-22
-00:00:39,620 --> 00:00:40,660
+21
+00:00:40,060 --> 00:00:40,700
 és molt cruixent
 
-23
-00:00:41,620 --> 00:00:42,720
+22
+00:00:42,080 --> 00:00:42,670
 està com fregit
 
-24
-00:00:42,720 --> 00:00:43,780
+23
+00:00:42,740 --> 00:00:43,870
 una mica fregit
 
-25
-00:00:45,400 --> 00:00:45,880
+24
+00:00:45,440 --> 00:00:45,920
 està bé, tu
 
-26
-00:00:46,840 --> 00:00:48,320
+25
+00:00:46,880 --> 00:00:48,360
 no sabria definir els sabors ni res
 
-27
-00:00:49,024 --> 00:00:49,740
+26
+00:00:49,056 --> 00:00:49,780
 normalment sempre
 
-28
-00:00:50,900 --> 00:00:52,500
+27
+00:00:50,940 --> 00:00:52,520
 el dia anterior o el mateix dia
 
-29
-00:00:52,500 --> 00:00:54,160
+28
+00:00:52,540 --> 00:00:54,200
 miro l'etapa que m'espera, no?
 
-30
-00:00:54,848 --> 00:00:55,780
-Potser notant els paisatges,
+29
+00:00:54,880 --> 00:00:55,710
+Potser no tant els paisatges,
 
-31
-00:00:55,800 --> 00:00:56,680
+30
+00:00:55,820 --> 00:00:56,700
 potser els quilòmetres
 
-32
-00:00:56,680 --> 00:00:57,740
+31
+00:00:56,700 --> 00:00:57,730
 i el destí més positiu.
 
-33
-00:00:58,656 --> 00:00:59,260
+32
+00:00:58,688 --> 00:00:59,280
 Avui no he mirat res.
 
-34
-00:00:59,820 --> 00:01:01,180
+33
+00:00:59,900 --> 00:01:01,200
 Avui, sorpresa, tu.
 
-35
-00:01:01,920 --> 00:01:02,660
+34
+00:01:01,960 --> 00:01:02,700
 A veure què ens espera.
 
-36
-00:01:03,264 --> 00:01:04,140
+35
+00:01:03,200 --> 00:01:04,180
 Tingueu en compte que jo aquestes
 
-37
-00:01:04,140 --> 00:01:05,920
+36
+00:01:04,180 --> 00:01:05,960
 etapes les tinc marcades des de fa anys,
 
-38
-00:01:06,100 --> 00:01:06,940
+37
+00:01:06,140 --> 00:01:06,960
 més de dos anys.
 
-39
-00:01:07,800 --> 00:01:08,480
+38
+00:01:07,840 --> 00:01:08,520
 Jo vaig començar a planificar
 
+39
+00:01:08,520 --> 00:01:09,520
+aquesta aventura fa més de dos anys
+
 40
-00:01:08,480 --> 00:01:09,240
-aquesta aventura fa més de
+00:01:09,520 --> 00:01:10,380
+i les vaig començar a
 
 41
-00:01:09,240 --> 00:01:10,280
-dos anys i les vaig començar
+00:01:10,380 --> 00:01:11,960
+marcar a les etapes al MAPI,
 
 42
-00:01:10,280 --> 00:01:11,880
-a marcar a les etapes al MAPI,
-
-43
-00:01:12,180 --> 00:01:13,540
+00:01:12,270 --> 00:01:13,580
 a l'aplicació aquesta que faig servir.
 
-44
-00:01:15,020 --> 00:01:17,860
+43
+00:01:15,040 --> 00:01:17,900
 I després jo sempre m'hi fixo
 
-45
-00:01:17,860 --> 00:01:18,960
+44
+00:01:17,900 --> 00:01:18,980
 i a vegades canvio alguna cosa.
 
-46
-00:01:19,420 --> 00:01:20,920
+45
+00:01:19,460 --> 00:01:20,960
 A vegades segueixo bastant estricte.
 
+46
+00:01:21,000 --> 00:01:22,640
+Aquí a la Índia estic seguint
+
 47
-00:01:20,920 --> 00:01:21,660
-Aquí a la Índia
+00:01:22,640 --> 00:01:23,780
+molt estricte el que vaig marcar
 
 48
-00:01:22,240 --> 00:01:23,120
-estic seguint molt estricte
+00:01:23,780 --> 00:01:23,940
+perquè
 
 49
-00:01:23,120 --> 00:01:23,980
-el que vaig marcar perquè
+00:01:24,800 --> 00:01:25,660
+ja em sembla bé, a
 
 50
-00:01:24,760 --> 00:01:25,340
-ja em sembla bé.
+00:01:25,660 --> 00:01:26,800
+altres països com Turquia
 
 51
-00:01:25,480 --> 00:01:28,140
-A altres països com Turquia no tant,
+00:01:27,900 --> 00:01:29,100
+no tant, vaig modificar una mica.
 
 52
-00:01:28,260 --> 00:01:29,080
-vaig modificar una mica.
-
-53
-00:01:29,720 --> 00:01:31,320
+00:01:29,760 --> 00:01:31,360
 I això, a veure què hi ha avui.
 
-54
-00:01:31,380 --> 00:01:31,480
+53
+00:01:31,420 --> 00:01:31,520
 Home,
 
+54
+00:01:31,600 --> 00:01:32,400
+en principi pujada,
+
 55
-00:01:31,560 --> 00:01:32,580
-en principi pujada perquè
+00:01:32,460 --> 00:01:33,920
+perquè vam estar ahir al punt baix,
 
 56
-00:01:32,580 --> 00:01:33,880
-vam estar ahir al punt baix,
+00:01:34,000 --> 00:01:35,120
+que és el punt baix de la vall,
 
 57
-00:01:33,960 --> 00:01:35,080
-que és el punt baix de la vall.
+00:01:35,290 --> 00:01:36,440
+en principi anirem pujant,
 
 58
-00:01:35,620 --> 00:01:36,400
-En principi anirem pujant,
-
-59
-00:01:36,460 --> 00:01:36,900
+00:01:36,480 --> 00:01:36,940
 però jo què sé,
 
-60
-00:01:36,900 --> 00:01:37,500
+59
+00:01:36,960 --> 00:01:37,540
 potser no.
 
+60
+00:02:19,296 --> 00:02:19,900
+Seguim pujant
+
 61
-00:02:12,780 --> 00:02:15,580
-Fins demà!
+00:02:19,980 --> 00:02:21,000
+poc a poc el dia d'avui
 
 62
-00:02:21,000 --> 00:02:21,248
-Avui,
+00:02:21,840 --> 00:02:23,140
+les 12.40 i pico
 
 63
-00:02:21,420 --> 00:02:23,100
-a les 12.40 i pico,
-
-64
-00:02:23,160 --> 00:02:25,820
+00:02:23,740 --> 00:02:25,860
 370 de desnivell positiu ja
 
+64
+00:02:25,860 --> 00:02:27,840
+fet i 10 quilòmetres
+
 65
-00:02:26,620 --> 00:02:28,460
-fet i 10 quilòmetres molt a poc a poc.
+00:02:27,840 --> 00:02:28,520
+molt poc a poc
 
 66
-00:02:30,080 --> 00:02:31,460
-Paisatge a poc a poc també va canviant,
+00:02:30,112 --> 00:02:31,470
+paisatge poc a poc també va canviant
 
 67
-00:02:31,500 --> 00:02:32,420
-tenim més pins.
+00:02:31,500 --> 00:02:32,480
+tenim més pins
 
 68
-00:02:33,952 --> 00:02:34,680
-Diria que això són pins,
+00:02:33,984 --> 00:02:34,720
+diria que això són pins,
 
 69
-00:02:34,860 --> 00:02:35,720
-ja no poso la mà al foc.
+00:02:34,880 --> 00:02:35,820
+ja no poso la mà al foc
 
 70
-00:02:37,560 --> 00:02:39,260
-Bueno, aquesta passada matinada
+00:02:36,520 --> 00:02:37,040
+bueno
 
 71
-00:02:40,580 --> 00:02:42,730
-hi ha hagut una gran, gran notícia,
+00:02:38,144 --> 00:02:39,300
+aquesta passada matinada
 
 72
-00:02:43,520 --> 00:02:45,640
-que és el solstici d'hivern,
+00:02:40,200 --> 00:02:41,480
+hi ha hagut una gran
 
 73
-00:02:46,300 --> 00:02:47,180
-a les dues i mitja.
+00:02:41,480 --> 00:02:43,020
+gran notícia
 
 74
-00:02:47,270 --> 00:02:48,520
-Hora Índia,
+00:02:43,940 --> 00:02:45,680
+que és el solstici d'hivern
 
 75
-00:02:49,500 --> 00:02:50,850
-s'ha produït el solstici,
+00:02:45,890 --> 00:02:47,220
+a les dues i mitja
 
 76
-00:02:51,920 --> 00:02:53,660
-que a la pràctica què vol dir?
+00:02:47,220 --> 00:02:48,600
+hora Índia
 
 77
-00:02:54,360 --> 00:02:55,280
-Vol dir que a partir d'avui,
+00:02:49,568 --> 00:02:50,820
+s'ha produït el solstici
 
 78
-00:02:56,020 --> 00:02:58,040
-cada cop, els dies són més llargs.
+00:02:52,080 --> 00:02:53,700
+que, bé, en la pràctica què vol dir?
 
 79
-00:02:58,860 --> 00:03:00,400
-Comença la remuntada.
+00:02:54,400 --> 00:02:55,300
+Vol dir que a partir d'avui
 
 80
-00:03:03,340 --> 00:03:04,380
-Ja sé que per mi això és
+00:02:56,040 --> 00:02:58,080
+cada cop els dies són més llargs.
 
 81
-00:03:04,380 --> 00:03:05,240
-important perquè, clar,
+00:02:58,980 --> 00:03:00,440
+Comença la remuntada.
 
 82
-00:03:06,080 --> 00:03:07,640
-si he d'acabar de caminar a les 5 i 20,
+00:03:03,660 --> 00:03:04,420
+Ja sé que per mi això és
 
 83
-00:03:07,880 --> 00:03:09,580
-doncs no tinc temps.
+00:03:04,420 --> 00:03:05,280
+important perquè, clar,
 
 84
-00:03:10,340 --> 00:03:10,740
-Bueno,
+00:03:06,120 --> 00:03:07,660
+si he d'acabar de caminar a les 5 i 20
 
 85
-00:03:10,880 --> 00:03:11,840
-encara seguirem molts
+00:03:08,480 --> 00:03:09,600
+doncs no tinc temps.
 
 86
-00:03:11,840 --> 00:03:15,540
-dies amb el temps justet,
+00:03:10,460 --> 00:03:12,360
+Bé, encara seguirem molts dies
 
 87
-00:03:15,600 --> 00:03:18,200
-però cada cop serà més llarg.
+00:03:13,472 --> 00:03:15,760
+amb el temps justet, no?
 
 88
-00:03:19,020 --> 00:03:19,420
-També,
+00:03:15,820 --> 00:03:18,200
+Però, bé, cada cop serà més llarg.
 
 89
-00:03:19,420 --> 00:03:20,520
-això ho vaig explicar l'any passat
+00:03:19,100 --> 00:03:19,480
+També,
 
 90
-00:03:20,520 --> 00:03:22,180
-i ho hauré d'explicar cada any,
+00:03:19,760 --> 00:03:20,560
+això ho vaig explicar l'any passat
 
 91
-00:03:22,240 --> 00:03:22,440
-però bueno,
+00:03:20,560 --> 00:03:22,220
+i ho hauré d'explicar cada any,
 
 92
-00:03:23,680 --> 00:03:25,780
-jo camino en direcció a l'est i,
+00:03:22,280 --> 00:03:22,520
+però jo
 
 93
-00:03:25,800 --> 00:03:26,080
-per tant,
+00:03:23,712 --> 00:03:25,820
+camino en direcció a l'est i,
 
 94
-00:03:27,170 --> 00:03:28,940
-si traiem aquesta variable,
+00:03:25,840 --> 00:03:26,140
+per tant,
 
 95
-00:03:30,060 --> 00:03:30,560
-la del sol,
+00:03:27,090 --> 00:03:29,020
+si traiem aquesta variable,
 
 96
-00:03:30,790 --> 00:03:33,380
-a mi cada cop els dies també
+00:03:30,100 --> 00:03:30,600
+la del sol,
 
 97
-00:03:33,380 --> 00:03:35,660
-se m'estan escurçant per baix.
+00:03:31,260 --> 00:03:31,540
+a mi,
 
 98
-00:03:35,660 --> 00:03:36,000
-Hello!
+00:03:32,030 --> 00:03:33,640
+cada cop els dies també se me
 
 99
-00:03:37,640 --> 00:03:39,080
-Perquè vaig caminant cap a l'est i tal,
+00:03:33,640 --> 00:03:35,720
+'n estan escurçant per baix,
 
 100
-00:03:39,120 --> 00:03:40,760
-però bueno,
+00:03:36,320 --> 00:03:39,140
+perquè vaig caminant cap a l'est i tal,
 
 101
-00:03:40,760 --> 00:03:40,900
-sí,
+00:03:39,160 --> 00:03:40,840
+però bueno,
 
 102
-00:03:40,980 --> 00:03:44,800
-que comença la remuntada.
+00:03:40,840 --> 00:03:40,940
+sí,
 
 103
-00:03:44,900 --> 00:03:45,080
-Let's go!
+00:03:41,060 --> 00:03:44,840
+que comença la remuntada,
 
 104
-00:03:52,768 --> 00:03:53,760
-Petita parada per dinar
+00:03:44,860 --> 00:03:45,140
+let's go.
 
 105
-00:03:53,760 --> 00:03:55,320
-a un lloc així modest.
+00:03:52,832 --> 00:03:53,800
+Petita parada per dinar
 
 106
-00:03:56,420 --> 00:04:00,360
-Arròs, llenties, dalt una mica de...
+00:03:53,800 --> 00:03:55,340
+a un lloc així modest
 
 107
-00:04:00,360 --> 00:04:01,800
-em sembla que això són bolets.
+00:03:56,960 --> 00:03:57,880
+arròs, llenties
 
 108
-00:04:03,560 --> 00:04:05,080
-Bueno, una mica així, un plat senzill.
+00:03:58,912 --> 00:04:00,240
+dalt una mica de
 
 109
-00:04:05,792 --> 00:04:07,020
-Sembla menjar de presó, jo ho sé.
+00:04:00,500 --> 00:04:01,720
+sembla que això són bolets
 
 110
-00:04:09,020 --> 00:04:10,460
-Però aquestes coses també, a veure,
+00:04:03,584 --> 00:04:04,540
+una mica així
 
 111
-00:04:10,460 --> 00:04:12,940
-és arròs amb llenties, no?
+00:04:04,540 --> 00:04:05,150
+un plat senzill,
 
 112
-00:04:13,480 --> 00:04:13,980
-Està bé, no ho sé.
+00:04:05,740 --> 00:04:06,540
+sembla menjar de presó
 
 113
-00:04:14,460 --> 00:04:15,520
-T'ho posen a la safata aquesta,
+00:04:06,720 --> 00:04:07,060
+jo ho sé
 
 114
-00:04:15,680 --> 00:04:16,180
-però no,
+00:04:08,800 --> 00:04:10,060
+però aquestes coses també
 
 115
-00:04:16,300 --> 00:04:16,540
-bo,
+00:04:10,060 --> 00:04:12,820
+és arròs amb llenties
 
 116
-00:04:16,600 --> 00:04:16,720
-bo,
+00:04:12,880 --> 00:04:14,040
+està bé, no ho sé
 
 117
-00:04:16,760 --> 00:04:16,820
-bo.
+00:04:14,340 --> 00:04:16,220
+t'ho posen a la safata aquesta, però no
 
 118
-00:04:18,720 --> 00:04:20,880
-A veure, avui dia 22
+00:04:16,250 --> 00:04:16,880
+bo, bo, bo
 
 119
-00:04:20,880 --> 00:04:23,580
-de desembre, dimarts,
+00:04:18,780 --> 00:04:19,440
+A veure,
 
 120
-00:04:23,620 --> 00:04:25,280
-avui és la grossa, el gordo.
+00:04:19,560 --> 00:04:22,460
+avui dia 22 de desembre,
 
 121
-00:04:26,752 --> 00:04:28,840
-I acaba de començar, val?
+00:04:22,520 --> 00:04:23,620
+dimarts,
 
 122
-00:04:28,840 --> 00:04:29,160
-O sigui,
+00:04:23,660 --> 00:04:24,620
+avui és la grossa,
 
 123
-00:04:29,320 --> 00:04:30,700
-són les 30.35 aquí,
+00:04:24,720 --> 00:04:25,340
+el Gordo,
 
 124
-00:04:30,820 --> 00:04:35,000
-però per això són les 9 a Catalunya.
+00:04:26,784 --> 00:04:28,040
+i acaba de començar.
 
 125
-00:04:35,310 --> 00:04:35,820
-Per tant,
+00:04:28,800 --> 00:04:29,180
+O sigui,
 
 126
-00:04:35,840 --> 00:04:36,360
-acaba de començar,
+00:04:29,340 --> 00:04:30,740
+són les 30.35 aquí,
 
 127
-00:04:36,400 --> 00:04:37,020
-no ha sortit la grossa.
+00:04:30,880 --> 00:04:35,040
+però per això són les 9 a Catalunya.
 
 128
-00:04:39,840 --> 00:04:41,760
-Jo sempre jugo a alguna cosa, com tothom.
+00:04:35,420 --> 00:04:35,860
+Per tant,
 
 129
-00:04:41,800 --> 00:04:43,380
-Jo crec que el número de la feina,
+00:04:35,880 --> 00:04:36,400
+acaba de començar,
 
 130
-00:04:43,720 --> 00:04:45,700
-de l'edemeter o del que sigui.
+00:04:36,440 --> 00:04:37,040
+no s'ho ha dit la grossa.
 
 131
-00:04:46,880 --> 00:04:47,340
-I aquest any és el
+00:04:39,820 --> 00:04:41,100
+Jo sempre jugo a alguna cosa,
 
 132
-00:04:47,340 --> 00:04:48,020
-primer que no puc jugar.
+00:04:41,100 --> 00:04:41,800
+com tothom,
 
 133
-00:04:48,480 --> 00:04:48,840
-L'any passat,
+00:04:41,800 --> 00:04:43,570
+que veig el número de la feina,
 
 134
-00:04:48,900 --> 00:04:49,980
-encara que no estava a Catalunya,
+00:04:43,740 --> 00:04:45,740
+de l'edemeter o del que sigui.
 
 135
-00:04:50,140 --> 00:04:50,840
-tenia algun número,
+00:04:46,880 --> 00:04:47,380
+I aquest any és el
 
 136
-00:04:50,920 --> 00:04:51,620
-perquè l'havia comprat
+00:04:47,380 --> 00:04:48,080
+primer que no puc jugar.
 
 137
-00:04:51,620 --> 00:04:52,500
-abans de sortir caminant.
+00:04:48,520 --> 00:04:49,300
+L'any passat, encara que
 
 138
-00:04:52,780 --> 00:04:54,010
-Aquest any no tinc res.
+00:04:49,300 --> 00:04:50,020
+no estava a Catalunya,
 
 139
-00:04:54,910 --> 00:04:55,520
-Tampoc crec que es pot
+00:04:50,180 --> 00:04:50,880
+tenia algun número,
 
 140
-00:04:55,520 --> 00:04:56,180
-comprar per l'estranger,
+00:04:50,960 --> 00:04:51,660
+perquè l'havia comprat
 
 141
-00:04:56,180 --> 00:04:57,940
-perquè detecta que estàs a fora del
+00:04:51,660 --> 00:04:52,540
+abans de sortir caminant.
 
 142
-00:04:57,940 --> 00:04:59,240
-país i no et deixa comprar el número.
+00:04:53,056 --> 00:04:54,480
+Aquest any no puc, no tinc res.
 
 143
-00:05:00,064 --> 00:05:00,980
-No tinc res, no tinc res.
+00:04:54,950 --> 00:04:55,500
+Tampoc crec que es pot
 
 144
-00:05:01,880 --> 00:05:02,200
-Llavors,
+00:04:55,500 --> 00:04:56,220
+comprar per l'estranger,
 
 145
-00:05:02,300 --> 00:05:02,820
-el no tenir gra,
+00:04:56,320 --> 00:04:58,260
+perquè detecta que estàs a fora del país
 
 146
-00:05:02,840 --> 00:05:04,040
-segur que toca esplugues,
+00:04:58,260 --> 00:04:59,280
+i no et deixa comprar el número.
 
 147
-00:05:04,120 --> 00:05:05,960
-segur que toca de metre, és lo típic.
+00:05:00,096 --> 00:05:01,020
+No tinc res, no tinc res.
 
 148
-00:05:06,480 --> 00:05:07,680
-Bueno, com no puc jugar,
+00:05:01,920 --> 00:05:02,240
+Llavors,
 
 149
-00:05:07,880 --> 00:05:10,480
-anem a fer un joc,
+00:05:02,340 --> 00:05:02,860
+el no tenir res,
 
 150
-00:05:10,570 --> 00:05:11,140
-anem a fer,
+00:05:02,880 --> 00:05:04,010
+segur que toca esplugues,
 
 151
-00:05:11,160 --> 00:05:11,340
-bueno,
+00:05:04,160 --> 00:05:06,000
+segur que toca de metre, és lo típic.
 
 152
-00:05:11,360 --> 00:05:11,700
-un joc,
+00:05:06,540 --> 00:05:07,720
+Bueno, com no puc jugar,
 
 153
-00:05:11,740 --> 00:05:12,280
-anem a fer com,
+00:05:09,888 --> 00:05:10,450
+anem a fer un joc,
 
 154
-00:05:12,400 --> 00:05:13,020
-a veure si em toca,
+00:05:10,540 --> 00:05:11,740
+anem a fer, bueno, un joc,
 
 155
-00:05:13,120 --> 00:05:13,160
-no?
+00:05:11,780 --> 00:05:13,200
+anem a fer com, a veure si em toca, no?
 
 156
-00:05:14,040 --> 00:05:15,100
+00:05:14,080 --> 00:05:15,140
 Jo diré un número, que
 
 157
-00:05:15,100 --> 00:05:16,020
+00:05:15,140 --> 00:05:16,060
 en aquest cas serà el 9,
 
 158
-00:05:16,700 --> 00:05:17,800
+00:05:16,980 --> 00:05:17,840
 com ahir vaig fer 9.000
 
 159
-00:05:17,800 --> 00:05:18,760
-quilòmetres, el 9, no?
+00:05:17,840 --> 00:05:18,800
+quilòmetres, el nou, no?
 
 160
-00:05:19,424 --> 00:05:21,320
-Si acaba en 9, la grossa,
+00:05:19,488 --> 00:05:20,440
+Si acaba el nou,
 
 161
-00:05:23,740 --> 00:05:24,960
-el proper àpat que faci,
+00:05:20,960 --> 00:05:21,360
+la grossa,
 
 162
-00:05:25,000 --> 00:05:25,780
-ja sigui aquesta nit
+00:05:23,500 --> 00:05:24,980
+el proper àpat que faci,
 
 163
-00:05:25,780 --> 00:05:28,280
-o demà, m'agafo el plat
+00:05:25,020 --> 00:05:26,860
+ja sigui aquesta nit o demà,
 
 164
-00:05:28,280 --> 00:05:29,240
-més car de la carta.
+00:05:27,680 --> 00:05:29,300
+m'agafo el plat més car de la carta.
 
 165
-00:05:29,740 --> 00:05:30,580
-Un llet en el millor restaurant
+00:05:29,500 --> 00:05:30,820
+Ho intento en el millor restaurant i
 
 166
-00:05:30,620 --> 00:05:32,020
-i m'agafo el plat més car de la carta,
+00:05:30,820 --> 00:05:32,060
+m'agafo el plat més car de la carta,
 
 167
-00:05:32,120 --> 00:05:32,620
+00:05:32,160 --> 00:05:32,660
 sigui el que sigui.
 
 168
-00:05:34,400 --> 00:05:34,920
-Difícil, eh?
+00:05:34,470 --> 00:05:34,820
+Difícil,
 
 169
-00:05:34,920 --> 00:05:35,920
-Perquè és una possibilitat
+00:05:34,840 --> 00:05:34,960
+eh?,
 
 170
-00:05:35,920 --> 00:05:36,320
-d'entrar a Déu.
+00:05:34,960 --> 00:05:36,360
+perquè és una possibilitat d'entrar a 10.
 
 171
-00:05:37,340 --> 00:05:38,000
-I bueno, per vosaltres
+00:05:37,080 --> 00:05:39,980
+I, bueno, per vosaltres ja serà dia 23,
 
 172
-00:05:39,080 --> 00:05:39,940
-ja serà dia 23.
+00:05:40,160 --> 00:05:43,220
+per tant, ja potser algú
 
 173
-00:05:40,020 --> 00:05:41,880
-Per tant, ja...
+00:05:43,220 --> 00:05:44,000
+de vosaltres és ric.
 
 174
-00:05:42,120 --> 00:05:43,960
-ja potser algú de vosaltres és ric.
+00:05:44,680 --> 00:05:46,640
+per tant, si a algú li ha tocat
 
 175
-00:05:44,800 --> 00:05:46,600
-Per tant, si algú li ha tocat
+00:05:46,640 --> 00:05:47,520
+a algú de vosaltres, compartiu
 
 176
-00:05:46,600 --> 00:05:47,500
-a algú de vosaltres, compartiu.
+00:05:48,672 --> 00:05:50,120
+aixeta.cat barra
 
 177
-00:05:48,640 --> 00:05:50,100
-Aixeta.cat barra
+00:05:50,360 --> 00:05:51,260
+la volta al món a feu,
 
 178
-00:05:50,280 --> 00:05:51,220
-la volta al món a feu.
+00:05:51,960 --> 00:05:52,340
+és broma
 
 179
-00:05:51,940 --> 00:05:52,280
-És broma.
+00:05:53,952 --> 00:05:54,800
+90 cèntims
 
 180
-00:05:53,984 --> 00:05:54,780
-90 cèntims
+00:05:54,800 --> 00:05:55,460
+m'ha costat,
 
 181
-00:05:54,780 --> 00:05:55,380
-m'ha costat.
-
-182
-00:05:55,936 --> 00:05:56,920
+00:05:55,968 --> 00:05:56,920
 90 cèntims
 
+182
+00:05:58,304 --> 00:05:59,060
+els indis
+
 183
-00:05:58,272 --> 00:05:59,580
-els indis tenen fama
+00:05:59,060 --> 00:06:00,080
+tenen fama d'escàmers
 
 184
-00:05:59,580 --> 00:06:00,900
-d'escàmers, d'atimadors
+00:06:00,080 --> 00:06:01,360
+d'antimadors, no?
 
 185
-00:06:02,912 --> 00:06:03,820
+00:06:02,944 --> 00:06:03,880
 moltes coses que surten
 
 186
-00:06:03,820 --> 00:06:04,760
+00:06:03,880 --> 00:06:04,840
 a les xarxes socials
 
 187
-00:06:05,960 --> 00:06:07,680
-però jo personalment
+00:06:06,400 --> 00:06:06,720
+però jo
 
 188
-00:06:08,130 --> 00:06:09,160
-això no m'ho he trobat
+00:06:07,220 --> 00:06:07,700
+personalment
 
 189
-00:06:10,360 --> 00:06:11,280
-què pites
+00:06:08,170 --> 00:06:09,180
+això no m'ho he trobat
 
 190
-00:06:13,520 --> 00:06:15,160
-quan vaig estar fent turisme per l'Índia
+00:06:10,440 --> 00:06:11,340
+què pites
 
 191
-00:06:15,620 --> 00:06:16,340
-sí que és veritat que
+00:06:11,340 --> 00:06:14,220
+Mira, quan vaig estar
 
 192
-00:06:16,340 --> 00:06:16,860
-a prop dels monuments
+00:06:14,220 --> 00:06:15,180
+fent turisme per l'Índia,
 
 193
-00:06:18,010 --> 00:06:19,640
-hi havia molta gent que et deia
+00:06:15,800 --> 00:06:16,360
+sí que és veritat que
 
 194
-00:06:19,640 --> 00:06:20,590
-vine a la meva botiga
+00:06:16,360 --> 00:06:16,850
+a prop dels monuments
 
 195
-00:06:21,780 --> 00:06:22,550
-o si vols un guia
+00:06:18,160 --> 00:06:19,680
+hi havia molta gent que et deia,
 
 196
-00:06:22,560 --> 00:06:25,080
-però tampoc ho considero
+00:06:19,740 --> 00:06:20,630
+vine a la meva botiga,
 
 197
-00:06:25,080 --> 00:06:25,540
-un timo.
+00:06:21,280 --> 00:06:22,660
+o si vols un guia,
 
 198
-00:06:26,460 --> 00:06:27,140
-I bueno, algun hotel
+00:06:22,740 --> 00:06:22,920
+tal,
 
 199
-00:06:27,140 --> 00:06:29,360
-segurament m'han donat
+00:06:24,040 --> 00:06:25,580
+però tampoc ho considero un timo.
 
 200
-00:06:29,360 --> 00:06:30,400
-un preu més alt per ser turista,
+00:06:26,360 --> 00:06:27,680
+I, bueno, algun hotel segurament
 
 201
-00:06:30,500 --> 00:06:30,800
-però bueno,
+00:06:28,980 --> 00:06:29,760
+m'ha donat un preu més
 
 202
-00:06:30,800 --> 00:06:31,200
-això crec que
+00:06:29,760 --> 00:06:30,440
+alt per ser turista,
 
 203
-00:06:31,200 --> 00:06:32,060
-m'ha passat a diversos països.
+00:06:30,540 --> 00:06:30,660
+però,
 
 204
-00:06:33,100 --> 00:06:34,060
-Però, no ho sé, aquí
-
-205
-00:06:34,060 --> 00:06:34,780
-em podrien haver cobrat
-
-206
-00:06:34,780 --> 00:06:37,000
-dos euros i m'ho hagués pagat igualment,
-
-207
-00:06:37,060 --> 00:06:37,180
-saps?
-
-208
-00:06:37,220 --> 00:06:38,430
-Vull dir que crec que són
-
-209
-00:06:39,360 --> 00:06:39,640
-hello.
-
-210
-00:06:41,632 --> 00:06:43,140
-Bastant honrada, diria la gent,
-
-211
-00:06:43,200 --> 00:06:43,380
-no sé.
-
-212
-00:06:44,032 --> 00:06:45,140
-Per cert, hi ha moments que em veieu
-
-213
-00:06:45,140 --> 00:06:45,640
-amb la gorra,
-
-214
-00:06:45,740 --> 00:06:47,000
-hi ha moments que em veieu amb el barret.
-
-215
-00:06:47,860 --> 00:06:49,180
-No m'acabo de decidir, eh?
-
-216
-00:06:50,280 --> 00:06:51,080
-Quan porto la caputxa
-
-217
-00:06:51,080 --> 00:06:52,240
-posada és més còmode la gorra.
-
-218
-00:06:53,030 --> 00:06:53,640
-però ara,
-
-219
-00:06:53,700 --> 00:06:54,020
-per exemple,
-
-220
-00:06:54,020 --> 00:06:55,020
-que em ve el sort de darrere
-
-221
-00:06:56,040 --> 00:06:57,100
-és millor el barat
-
-222
-00:06:57,100 --> 00:06:58,480
-que em cobreix més, no sé
-
-223
-00:07:00,096 --> 00:07:01,280
-potser llenço la gorra o la regalo
-
-224
-00:07:01,700 --> 00:07:01,940
-no sé
-
-225
-00:07:02,784 --> 00:07:04,460
-diria que la ruta sorpresa d'avui
-
-226
-00:07:05,540 --> 00:07:06,620
-ens porta a poc a poc
-
-227
-00:07:06,620 --> 00:07:08,620
-a poc a poc cap a aquell port de muntanya
-
-228
-00:07:08,620 --> 00:07:09,260
-que es veu allà
-
-229
-00:07:10,520 --> 00:07:10,920
-diria
-
-230
-00:07:12,640 --> 00:07:14,590
-molt a poc a poc, cada cop més arbres
-
-231
-00:07:16,352 --> 00:07:17,920
-d'aquests pins grans
-
-232
-00:07:19,620 --> 00:07:20,700
-i després suposo que tocarà a baix
-
-233
-00:07:20,700 --> 00:07:20,960
-sí
-
-234
-00:07:21,260 --> 00:07:21,420
-Sí.
-
-235
-00:08:15,648 --> 00:08:18,320
-Fins demà!
-
-236
-00:08:21,260 --> 00:08:21,980
-On aneu?
-
-237
-00:08:22,816 --> 00:08:24,400
-La meva dona és a l'Escada Patra,
-
-238
-00:08:24,540 --> 00:08:25,400
-a dos o quatre quilòmetres.
-
-239
-00:08:25,800 --> 00:08:26,940
-I d'on vens?
-
-240
-00:08:27,240 --> 00:08:27,780
-A Chandigarh.
-
-241
-00:08:28,520 --> 00:08:29,840
-Hi has treballat o has estudiat?
-
-242
-00:08:30,100 --> 00:08:32,380
-Hi he treballat i m'he resignat.
-
-243
-00:08:32,960 --> 00:08:34,140
-T'has resignat?
-
-244
-00:08:34,180 --> 00:08:34,280
-Sí.
-
-245
-00:08:35,264 --> 00:08:36,040
-Per quina raó?
-
-246
-00:08:36,160 --> 00:08:37,200
-Si em pots preguntar.
-
-247
-00:08:37,300 --> 00:08:39,420
-Sí, m'he canviat la meva professió.
-
-248
-00:08:39,900 --> 00:08:41,360
-Ara aneu a l'armada de mercenaries.
-
-249
-00:08:41,840 --> 00:08:41,940
-Què?
-
-250
-00:08:42,540 --> 00:08:43,100
-Armada de mercenaries.
-
-251
-00:08:43,776 --> 00:08:44,440
-Armada de mercenaries?
-
-252
-00:08:44,840 --> 00:08:44,940
-Sí.
-
-253
-00:08:45,620 --> 00:08:45,940
-Uau,
-
-254
-00:08:46,000 --> 00:08:47,820
-com és que algú que va
-
-255
-00:08:47,820 --> 00:08:48,860
-néixer a les muntanyes
-
-256
-00:08:48,860 --> 00:08:50,700
-s'acabarà a l'església.
-
-257
-00:08:50,820 --> 00:08:51,880
-És molt estrany, no?
-
-258
-00:08:52,416 --> 00:08:53,680
-Perquè m'agraden els vaixells
-
-259
-00:08:53,680 --> 00:08:55,260
-i m'agraden les muntanyes,
-
-260
-00:08:55,320 --> 00:08:58,160
-però per fer alguna cosa hem
-
-261
-00:08:58,160 --> 00:09:00,440
-d'anar-hi i treballar-hi.
-
-262
-00:09:02,180 --> 00:09:02,280
-D'acord.
-
-263
-00:09:02,780 --> 00:09:04,300
-Celebres el Nadal aquí a l'Índia?
-
-264
-00:09:04,400 --> 00:09:04,780
-No en tinc ni idea.
-
-265
-00:09:05,100 --> 00:09:06,580
-Sí, celebrem el Nadal.
-
-266
-00:09:07,280 --> 00:09:07,720
-Interessant.
-
-267
-00:09:08,224 --> 00:09:08,580
-D'acord,
-
-268
-00:09:08,640 --> 00:09:09,760
-és la meva primera vegada aquí,
-
-269
-00:09:09,820 --> 00:09:11,840
-a l'Imachar Pradesh.
-
-270
-00:09:12,540 --> 00:09:14,560
-Què és una cosa a la qual pots
-
-271
-00:09:14,560 --> 00:09:16,300
-recomanar-me d'aquesta àrea?
-
-272
-00:09:16,300 --> 00:09:19,900
-La cosa més famosa a Himachal Pradesh
-
-273
-00:09:19,900 --> 00:09:21,460
-és l'apar de Himachal Pradesh.
-
-274
-00:09:21,680 --> 00:09:23,000
-A Himachal Pradesh,
-
-275
-00:09:23,300 --> 00:09:25,820
-la cidua de Himachal és molt famosa.
-
-276
-00:09:26,920 --> 00:09:27,560
-Què?
-
-277
-00:09:28,120 --> 00:09:29,320
-La cidua de Himachal Pradesh.
-
-278
-00:09:29,460 --> 00:09:30,120
-Què és això?
-
-279
-00:09:30,640 --> 00:09:31,460
-És feta de què?
-
-280
-00:09:31,860 --> 00:09:34,620
-És feta de vi, només de vi.
-
-281
-00:09:34,820 --> 00:09:36,620
-I s'estafa d'una...
-
-282
-00:09:37,664 --> 00:09:39,240
-Podríem dir que és
-
-283
-00:09:39,240 --> 00:09:41,320
-vegetariana o no vegetariana.
-
-284
-00:09:41,320 --> 00:09:42,580
-Vosaltres aneu dos o
-
-285
-00:09:42,580 --> 00:09:44,240
-quatre quilòmetres endavant
-
-286
-00:09:44,240 --> 00:09:47,640
-i tindreu un hotel allà i
-
-287
-00:09:47,640 --> 00:09:49,500
-podeu menjar cidus allà.
-
-288
-00:09:50,560 --> 00:09:51,120
-Ok,
-
-289
-00:09:51,220 --> 00:09:53,200
-ho escriuré perquè és
-
-290
-00:09:53,200 --> 00:09:53,920
-una paraula difícil,
-
-291
-00:09:53,960 --> 00:09:54,240
-però...
-
-292
-00:09:54,240 --> 00:09:55,400
-Moltes gràcies.
-
-293
-00:09:55,820 --> 00:09:56,260
-Gràcies.
-
-294
-00:09:56,840 --> 00:09:58,280
-Hem seguit parlant amb
-
-295
-00:09:58,280 --> 00:10:00,200
-el Riquid o algú així,
-
-296
-00:10:00,590 --> 00:10:02,080
-després de gravar el vídeo,
-
-297
-00:10:03,140 --> 00:10:04,540
-i m'ha dit que ell viu
-
-298
-00:10:04,540 --> 00:10:07,280
-a 2,7 quilòmetres d'aquí
-
-299
-00:10:07,280 --> 00:10:08,400
-i m'ha convidat a casa
-
-300
-00:10:08,400 --> 00:10:09,140
-seva a passar la nit.
-
-301
-00:10:10,660 --> 00:10:11,980
-M'he dignat aquesta
-
-302
-00:10:11,980 --> 00:10:13,460
-vegada, sí, a obrir el mapa
-
-303
-00:10:14,500 --> 00:10:15,380
-per veure on estava el poble.
-
-304
-00:10:15,420 --> 00:10:17,480
-El poble està literalment al punt més alt
-
-305
-00:10:17,700 --> 00:10:19,020
-del port que porto
-
-306
-00:10:19,020 --> 00:10:19,800
-pujant tot el dia d'avui.
-
-307
-00:10:21,376 --> 00:10:22,840
-15-40.000 metres d'esnit
-
-308
-00:10:22,840 --> 00:10:25,580
-positiu i 21 quilòmetres.
-
-309
-00:10:25,640 --> 00:10:27,720
-Això vol dir que si anés a casa
-
-310
-00:10:27,720 --> 00:10:29,160
-seva faria una etapa curta.
-
-311
-00:10:29,740 --> 00:10:30,620
-Avui caminaria poc, però
-
-312
-00:10:32,180 --> 00:10:32,740
-crec que val la pena
-
-313
-00:10:32,740 --> 00:10:34,140
-perquè és un lloc tan únic.
-
-314
-00:10:34,912 --> 00:10:38,420
-Estem a 2.600 o algo
-
-315
-00:10:38,420 --> 00:10:39,240
-així, estem molt alts.
-
-316
-00:10:39,904 --> 00:10:41,540
-D'altura un lloc és això,
-
-317
-00:10:41,540 --> 00:10:42,900
-el punt més alt del port,
-
-318
-00:10:43,020 --> 00:10:44,320
-i ell diu que viu enmig del bosc
-
-319
-00:10:44,320 --> 00:10:46,960
-envoltat d'arbres fruiters de poma,
-
-320
-00:10:47,060 --> 00:10:49,140
-perquè aquí la majoria de gent
-
-321
-00:10:49,140 --> 00:10:50,880
-es dedica al cultiu de la poma.
-
-322
-00:10:51,720 --> 00:10:52,500
-Què pites?
-
-323
-00:10:54,336 --> 00:10:57,500
-Doncs sí, sí, crec que m'hi quedaré.
-
-324
-00:10:57,630 --> 00:10:59,080
-Encara queda tres quarts
-
-325
-00:10:59,080 --> 00:10:59,840
-d'hora o així per arribar.
-
-326
-00:11:01,040 --> 00:11:02,540
-Bueno, acabo literalment
-
-327
-00:11:02,540 --> 00:11:03,360
-d'arribar al port
-
-328
-00:11:03,360 --> 00:11:03,660
-i
-
-329
-00:11:04,320 --> 00:11:04,980
-el paisatge a l'altra
-
-330
-00:11:04,980 --> 00:11:05,840
-banda és molt diferent.
-
-331
-00:11:05,860 --> 00:11:07,320
-Aquí tenim el Rajit esperant-nos.
-
-332
-00:11:08,140 --> 00:11:09,020
-Hola, hola.
-
-333
-00:11:10,060 --> 00:11:11,940
-Molt diferent aquest costat del port.
-
-334
-00:11:12,560 --> 00:11:13,340
-Veiem molta neu.
-
-335
-00:11:13,520 --> 00:11:15,120
-Cooper Peak.
-
-336
-00:11:16,140 --> 00:11:17,660
-Aquest és el punt més alt
-
-337
-00:11:17,660 --> 00:11:20,600
-de Shimla a Ruru.
-
-338
-00:11:21,220 --> 00:11:22,040
-Aquest és el punt més alt.
-
-339
-00:11:22,340 --> 00:11:24,740
-El punt més alt d'aquesta zona.
-
-340
-00:11:24,960 --> 00:11:25,040
-Uau.
-
-341
-00:11:26,336 --> 00:11:27,000
-Molt bo, molt bo.
-
-342
-00:11:27,450 --> 00:11:28,420
-M'he convidat amb el meu
-
-343
-00:11:28,420 --> 00:11:29,500
-amic per dinar avui nit.
-
-344
-00:11:29,840 --> 00:11:30,580
-Sí, sí,
-
-345
-00:11:31,480 --> 00:11:31,900
-gràcies, gràcies.
-
-346
-00:11:32,160 --> 00:11:34,260
-Ok, explotem la ciutat.
-
-347
-00:11:35,100 --> 00:11:37,600
-Es veuen unes muntanyotes allà al fons?
-
-348
-00:11:38,720 --> 00:11:39,328
-Ostres, tu!
-
-349
-00:11:40,920 --> 00:11:41,760
-Mira, muntanyes, eh?
-
-350
-00:11:42,176 --> 00:11:43,080
-I això que avui està el
-
-351
-00:11:43,080 --> 00:11:43,920
-dia una mica ennuvolat,
-
-352
-00:11:43,980 --> 00:11:44,080
-eh?
-
-353
-00:11:45,010 --> 00:11:45,360
-Bueno,
-
-354
-00:11:45,470 --> 00:11:46,320
-el noi aquest m'ha dit que
-
-355
-00:11:46,320 --> 00:11:47,010
-està espantant el seu cosí,
-
-356
-00:11:47,100 --> 00:11:48,200
-però que ell en realitat viu
-
-357
-00:11:48,200 --> 00:11:49,500
-dos quilòmetres més enllà.
-
-358
-00:11:49,580 --> 00:11:49,880
-Per tant,
-
-359
-00:11:50,020 --> 00:11:51,080
-doncs camino,
-
-360
-00:11:51,220 --> 00:11:51,600
-ja sé,
-
-361
-00:11:51,700 --> 00:11:52,360
-ja que estic,
-
-362
-00:11:52,420 --> 00:11:53,440
-està la meva ruta,
-
-363
-00:11:53,520 --> 00:11:55,680
-i camino i ens veiem per
-
-364
-00:11:56,480 --> 00:11:57,360
-allà que se baia.
-
-365
-00:12:17,240 --> 00:12:18,860
-D'acord, doncs, casa del noi aquest està
-
-366
-00:12:18,860 --> 00:12:20,640
-a aquesta intersecció, uns
-
-367
-00:12:20,700 --> 00:12:22,820
-una mica cap aquí, i diu que em porta
-
-368
-00:12:23,300 --> 00:12:24,900
-amb moto, 500 metres
-
-369
-00:12:26,200 --> 00:12:27,260
-i he parat
-
-370
-00:12:27,260 --> 00:12:28,950
-el track aquí, per tant demà començaré
-
-371
-00:12:29,060 --> 00:12:30,000
-des d'aquí i seguiré per
-
-372
-00:12:30,000 --> 00:12:30,820
-la carretera cap a baix.
-
-373
-00:12:31,200 --> 00:12:32,260
-Molt més fred aquesta
-
-374
-00:12:32,260 --> 00:12:33,160
-vessant de la muntanya
-
-375
-00:12:33,160 --> 00:12:33,780
-que l'altra, eh?
-
-376
-00:12:33,780 --> 00:12:33,900
-Bo!
-
-377
-00:12:38,380 --> 00:12:39,300
-Doncs ja està.
-
-378
-00:12:39,780 --> 00:12:40,900
-L'últim tram l'he fet
-
-379
-00:12:40,900 --> 00:12:42,220
-caminant perquè la carretera
-
-380
-00:12:42,220 --> 00:12:43,000
-estava molt malestat.
-
-381
-00:12:43,780 --> 00:12:44,820
-Doncs tot això són arbres
-
-382
-00:12:44,820 --> 00:12:47,100
-de pomers, no?
-
-383
-00:12:48,416 --> 00:12:48,660
-Molt bé.
-
-384
-00:12:50,380 --> 00:12:50,640
-Molt bé.
-
-385
-00:12:50,720 --> 00:12:52,240
-A veure què tal aquesta família.
-
-386
-00:12:52,736 --> 00:12:53,240
-Espero que bé.
-
-387
-00:12:59,380 --> 00:13:01,020
-Bueno, bones vistes té la casa aquesta.
-
-388
-00:13:01,720 --> 00:13:02,180
-Brutals, eh?
-
-389
-00:13:02,688 --> 00:13:03,620
-M'han dit que si vull
-
-390
-00:13:03,620 --> 00:13:04,430
-anar a caçar amb ells.
-
-391
-00:13:04,500 --> 00:13:07,060
-You will go hunting now, this animal, eh?
-
-392
-00:13:07,776 --> 00:13:08,540
-I never hunt,
-
-393
-00:13:08,580 --> 00:13:09,600
-I never hunt in my life,
-
-394
-00:13:09,720 --> 00:13:09,860
-but,
-
-395
-00:13:10,000 --> 00:13:10,620
-ok,
-
-396
-00:13:10,760 --> 00:13:10,920
-ok,
-
-397
-00:13:10,960 --> 00:13:11,120
+00:06:30,720 --> 00:06:30,860
 bueno,
 
-398
-00:13:11,240 --> 00:13:11,520
-aquest,
+205
+00:06:30,860 --> 00:06:31,360
+això crec que m'ha
 
-399
-00:13:11,640 --> 00:13:12,160
-anirà a caçar.
+206
+00:06:31,360 --> 00:06:32,080
+passat a diversos països.
 
-400
-00:13:12,200 --> 00:13:12,880
-Jo dic que no,
+207
+00:06:33,140 --> 00:06:33,420
+Però,
 
-401
-00:13:12,920 --> 00:13:13,220
-que no,
+208
+00:06:33,450 --> 00:06:33,860
+no ho sé,
 
-402
-00:13:13,240 --> 00:13:14,580
-no els acompanyo jo això de la casa,
+209
+00:06:33,980 --> 00:06:35,180
+aquí em podrien haver cobrat dos
 
-403
-00:13:14,640 --> 00:13:14,720
-no.
+210
+00:06:35,180 --> 00:06:37,020
+euros i m'ho hagués pagat igualment,
 
-404
-00:13:16,540 --> 00:13:18,160
-Hola, la mare i el pare.
+211
+00:06:37,100 --> 00:06:37,220
+saps?
 
-405
-00:13:18,680 --> 00:13:20,740
-Hola, thank you very much for inviting.
+212
+00:06:37,220 --> 00:06:38,570
+vull dir que crec que són
 
-406
-00:13:20,740 --> 00:13:21,560
+213
+00:06:39,020 --> 00:06:39,680
+hello
+
+214
+00:06:41,664 --> 00:06:43,180
+bastant honrada diria la gent
+
+215
+00:06:43,180 --> 00:06:44,540
+no sé, per cert hi ha
+
+216
+00:06:44,540 --> 00:06:45,180
+moments que em veieu
+
+217
+00:06:45,180 --> 00:06:45,680
+amb la gorra,
+
+218
+00:06:45,760 --> 00:06:47,040
+hi ha moments que em veieu amb el barret
+
+219
+00:06:47,840 --> 00:06:49,080
+no m'acabo de decidir
+
+220
+00:06:49,080 --> 00:06:49,460
+quan
+
+221
+00:06:50,336 --> 00:06:51,420
+porto la caputxa posada
+
+222
+00:06:51,420 --> 00:06:52,280
+és més còmode la gorra
+
+223
+00:06:53,120 --> 00:06:54,260
+però ara per exemple que
+
+224
+00:06:54,260 --> 00:06:55,120
+em ve el sort de la darrera
+
+225
+00:06:56,600 --> 00:06:57,120
+és millor el barret
+
+226
+00:06:57,120 --> 00:06:58,540
+que em cobreix més, no sé
+
+227
+00:07:00,128 --> 00:07:01,320
+potser llenço la gorra o la regalo
+
+228
+00:07:01,320 --> 00:07:02,000
+no sé
+
+229
+00:07:02,944 --> 00:07:04,500
+diria que la ruta sorpresa d'avui
+
+230
+00:07:04,890 --> 00:07:06,620
+ens porta a poc a poc,
+
+231
+00:07:06,620 --> 00:07:07,260
+a poc a poc,
+
+232
+00:07:07,260 --> 00:07:08,280
+cap a aquell port de
+
+233
+00:07:08,280 --> 00:07:09,320
+muntanya que es veu allà,
+
+234
+00:07:09,340 --> 00:07:09,440
+diria.
+
+235
+00:07:12,660 --> 00:07:15,280
+Molt a poc a poc, cada cop més arbres d
+
+236
+00:07:16,384 --> 00:07:18,000
+'aquests pins grans.
+
+237
+00:07:19,260 --> 00:07:21,024
+I després suposo que tocarà a baixar, sí.
+
+238
+00:08:01,220 --> 00:08:04,020
+Fins demà!
+
+239
+00:08:13,980 --> 00:08:14,340
+Mireu,
+
+240
+00:08:14,360 --> 00:08:17,100
+una zona de pinja aquí ben maca,
+
+241
+00:08:17,140 --> 00:08:18,060
+sense matolls,
+
+242
+00:08:18,060 --> 00:08:18,750
+al costat de la carretera.
+
+243
+00:08:20,352 --> 00:08:21,140
+Aquí segur que s'hi fan
+
+244
+00:08:21,140 --> 00:08:22,860
+bolets i aquí podria acampar,
+
+245
+00:08:23,810 --> 00:08:24,620
+si no fos l'hora que és.
+
+246
+00:08:25,840 --> 00:08:26,910
+I hi ha una mica d'escombraries.
+
+247
+00:08:27,180 --> 00:08:27,480
 Bueno,
 
-407
-00:13:22,240 --> 00:13:23,200
-estem aquí xerrant
+248
+00:08:28,160 --> 00:08:30,260
+s'apropa Nadal i encara
 
-408
-00:13:23,200 --> 00:13:24,880
-a la sala principal
+249
+00:08:30,260 --> 00:08:31,720
+no sé ni jo el que faré.
 
-409
-00:13:25,920 --> 00:13:27,140
-hem parlat de lleopards
+250
+00:08:32,000 --> 00:08:33,420
+Crec que avui ho pensaré
 
-410
-00:13:27,180 --> 00:13:29,560
-i m'han portat ara aquest plat
+251
+00:08:33,420 --> 00:08:34,230
+i demà ja us ho diré.
 
-411
-00:13:29,970 --> 00:13:31,440
-que no sé el nom, però bueno
+252
+00:08:35,400 --> 00:08:37,060
+el que sí que puc dir
 
-412
-00:13:31,440 --> 00:13:32,440
-m'han explicat que és
+253
+00:08:37,060 --> 00:08:37,780
+-vos és que estaré sol.
 
-413
-00:13:33,660 --> 00:13:35,140
-bueno, no et diré el que porta
+254
+00:08:38,100 --> 00:08:38,520
+Oh!
 
-414
-00:13:35,140 --> 00:13:36,520
-però bueno, és un embotit de
+255
+00:08:40,160 --> 00:08:42,480
+I com estaré sol, no tindré cap regal.
 
-415
-00:13:37,300 --> 00:13:38,220
-cabra, gout
+256
+00:08:42,760 --> 00:08:43,180
+Oh!
 
-416
-00:13:38,980 --> 00:13:40,240
-sí, venia a ser una
+257
+00:08:44,660 --> 00:08:45,240
+Llàstima, no?
 
-417
-00:13:40,240 --> 00:13:43,400
-una salcitxa
+258
+00:08:45,260 --> 00:08:46,760
+Bé, jo per vosaltres us
 
-418
-00:13:43,400 --> 00:13:44,860
-una morcilla
+259
+00:08:46,760 --> 00:08:48,220
+porto una idea de regal
 
-419
-00:13:44,860 --> 00:13:46,760
-de cabra
+260
+00:08:48,220 --> 00:08:48,400
+d
 
-420
-00:13:46,760 --> 00:13:48,640
-i és especial d'àper
+261
+00:08:49,010 --> 00:08:50,160
+'última hora per allò que
 
-421
-00:13:49,520 --> 00:13:50,300
-ximbla, o sigui
+262
+00:08:50,160 --> 00:08:50,940
+dius la típica persona
 
-422
-00:13:50,300 --> 00:13:50,380
-O sigui,
+263
+00:08:50,940 --> 00:08:51,800
+que no saps què regalar-li.
 
-423
-00:13:50,440 --> 00:13:52,320
-només de la zona a voltant
+264
+00:08:52,460 --> 00:08:54,460
+Doncs mira, Splash Play Barcelona.
 
-424
-00:13:52,320 --> 00:13:53,240
-de Ximbla tan alta.
+265
+00:08:55,328 --> 00:08:55,840
+Què és això?
 
-425
-00:13:53,420 --> 00:13:55,620
-Bueno, total, anem a provar-ho.
+266
+00:08:55,940 --> 00:08:56,920
+És un espai
 
-426
-00:13:59,040 --> 00:13:59,320
+267
+00:08:57,560 --> 00:09:00,660
+on pots desfogar la teva creativitat.
+
+268
+00:09:01,792 --> 00:09:02,180
+Fent què?
+
+269
+00:09:02,420 --> 00:09:02,840
+Pintant.
+
+270
+00:09:03,350 --> 00:09:04,150
+Enric, jo no sé pintar.
+
+271
+00:09:04,180 --> 00:09:05,060
+No cal saber pintar.
+
+272
+00:09:05,200 --> 00:09:06,760
+Mira, et donen globus,
+
+273
+00:09:07,460 --> 00:09:08,520
+et donen pistoles d'aigua,
+
+274
+00:09:09,120 --> 00:09:10,620
+et donen guants de boxa.
+
+275
+00:09:10,800 --> 00:09:12,160
+Llavors, tu esculls els colors
+
+276
+00:09:13,200 --> 00:09:14,400
+i pintes el quadre
+
+277
+00:09:14,400 --> 00:09:16,460
+una mica fent aquestes
+
+278
+00:09:16,460 --> 00:09:17,520
+tècniques de pintura
+
+279
+00:09:17,520 --> 00:09:20,240
+així boges i divertides.
+
+280
+00:09:20,560 --> 00:09:22,380
+I crec que és una idea genial
+
+281
+00:09:22,380 --> 00:09:24,000
+per anar amb família i amics,
+
+282
+00:09:24,980 --> 00:09:25,920
+no només regalant,
+
+283
+00:09:25,940 --> 00:09:27,340
+pot ser regalant o no regalant,
+
+284
+00:09:28,640 --> 00:09:30,700
+i passar una tarda divertida
+
+285
+00:09:30,700 --> 00:09:32,760
+fent aquestes pintures,
+
+286
+00:09:32,840 --> 00:09:33,700
+És que queden bé,
+
+287
+00:09:33,760 --> 00:09:34,640
+si mireu els quadres
+
+288
+00:09:34,640 --> 00:09:35,300
+que us faig passangui,
+
+289
+00:09:35,360 --> 00:09:35,760
+són xules.
+
+290
+00:09:36,192 --> 00:09:37,000
+I la gràcia,
+
+291
+00:09:37,100 --> 00:09:38,780
+a part de fer l'activitat i tot plegat,
+
+292
+00:09:38,860 --> 00:09:40,060
+us passareu bé,
+
+293
+00:09:40,230 --> 00:09:40,940
+és que després,
+
+294
+00:09:41,040 --> 00:09:41,180
+clar,
+
+295
+00:09:41,260 --> 00:09:42,280
+us en porteu un quadre a casa.
+
+296
+00:09:43,560 --> 00:09:44,640
+Que segur que teniu la típica paret
+
+297
+00:09:44,640 --> 00:09:45,860
+blanca que no sabeu què posar.
+
+298
+00:09:46,900 --> 00:09:48,100
+Doncs tingueu en compte
+
+299
+00:09:48,100 --> 00:09:49,040
+Splash Play Barcelona,
+
+300
+00:09:49,380 --> 00:09:51,940
+al carrer Concili de Trento,
+
+301
+00:09:51,960 --> 00:09:52,640
+número 7,
+
+302
+00:09:52,740 --> 00:09:54,500
+a prop del metro Clot i Glòries,
+
+303
+00:09:55,744 --> 00:09:56,820
+i tingueu en compte,
+
+304
+00:09:56,840 --> 00:09:57,360
+per regalar,
+
+305
+00:09:57,440 --> 00:10:00,440
+que amb el cupó ENRICSPLASH
+
+306
+00:10:01,480 --> 00:10:04,400
+teniu un 5% de descompte.
+
+307
+00:10:05,376 --> 00:10:06,340
+Splash Play Barcelona.
+
+308
+00:10:31,480 --> 00:10:32,480
+Sí, m'he canviat la meva professió.
+
+309
+00:10:33,260 --> 00:10:34,700
+Ara vaig a l'armada de mercenaries.
+
+310
+00:10:35,200 --> 00:10:35,640
+Què?
+
+311
+00:10:35,820 --> 00:10:36,360
+Armada de mercenaries.
+
+312
+00:10:37,088 --> 00:10:37,880
+Armada de mercenaries?
+
+313
+00:10:38,140 --> 00:10:38,540
+Armada de mercenaries.
+
+314
+00:10:38,800 --> 00:10:39,240
+Uau,
+
+315
+00:10:39,260 --> 00:10:41,120
+com és que algú que va
+
+316
+00:10:41,120 --> 00:10:42,180
+néixer a les muntanyes
+
+317
+00:10:42,180 --> 00:10:44,020
+es troba a l'armada de mercenaries?
+
+318
+00:10:44,140 --> 00:10:45,160
+És molt estrany, no?
+
+319
+00:10:45,696 --> 00:10:47,260
+Perquè m'agraden els vaixells i
+
+320
+00:10:47,410 --> 00:10:49,140
+m'agraden les muntanyes també, però
+
+321
+00:10:50,080 --> 00:10:51,180
+per fer alguna cosa
+
+322
+00:10:51,180 --> 00:10:53,680
+hem d'anar-hi i treballar-hi.
+
+323
+00:10:54,760 --> 00:10:55,560
+D'acord.
+
+324
+00:10:55,580 --> 00:10:56,060
+D'acord.
+
+325
+00:10:56,060 --> 00:10:57,600
+Celebres el Nadal aquí a l'Índia?
+
+326
+00:10:57,680 --> 00:10:57,900
 Sí,
 
-427
-00:13:59,320 --> 00:14:00,360
-és com una mortilla o
-
-428
-00:14:00,360 --> 00:14:01,260
-com una botifarra negra.
-
-429
-00:14:01,960 --> 00:14:03,320
-Té un sabor una mica diferent,
-
-430
-00:14:05,248 --> 00:14:06,400
-pel que no és el porc, però
-
-431
-00:14:06,980 --> 00:14:07,200
-està bé.
-
-432
-00:14:08,020 --> 00:14:08,380
-Està bé,
-
-433
-00:14:08,460 --> 00:14:08,700
-és molt,
-
-434
-00:14:08,820 --> 00:14:08,940
-això,
-
-435
-00:14:09,000 --> 00:14:09,820
-no m'ho acabo ni de cony.
-
-436
-00:14:10,740 --> 00:14:11,760
-Està bé, very good, very good.
-
-437
-00:14:12,380 --> 00:14:12,660
-Bueno,
-
-438
-00:14:12,680 --> 00:14:13,460
-al final sí que m'apunto
-
-439
-00:14:13,460 --> 00:14:14,410
-el pla de la caça.
-
-440
-00:14:15,776 --> 00:14:16,880
-Jo no estic d'acord
-
-441
-00:14:16,880 --> 00:14:17,660
-amb el tema de la caça,
-
-442
-00:14:17,660 --> 00:14:19,920
-encara que entenc que és necessari
-
-443
-00:14:19,920 --> 00:14:21,260
-per determinades coses, però
-
-444
-00:14:22,120 --> 00:14:23,520
-bé, però, bueno, clar, és
-
-445
-00:14:23,560 --> 00:14:25,820
-he pensat, ostres, encara que no estiguis
-
-446
-00:14:25,820 --> 00:14:27,700
-d'acord, és una cosa que potser
-
-447
-00:14:27,800 --> 00:14:28,660
-no fas mai més a la vida,
-
-448
-00:14:28,680 --> 00:14:29,760
-això d'acompanyar gent a caçar
-
-449
-00:14:30,150 --> 00:14:31,290
-això és a dir, m'han dit que no gravi
-
-450
-00:14:33,216 --> 00:14:34,000
-ni l'arma
-
-451
-00:14:35,240 --> 00:14:35,560
-ni
-
-452
-00:14:35,560 --> 00:14:36,180
-l'animal
-
-453
-00:14:38,784 --> 00:14:39,960
-que caixin, o no caixin
-
-454
-00:14:39,960 --> 00:14:41,300
-perquè això a vegades va com va, no?
-
-455
-00:14:41,320 --> 00:14:41,680
-A vegades no
-
-456
-00:14:41,680 --> 00:14:42,240
-troben.
-
-457
-00:14:42,540 --> 00:14:43,960
-Llavors el tema consisteix en caminar
-
-458
-00:14:43,960 --> 00:14:46,000
-res, caminarem 200-300
-
-459
-00:14:46,000 --> 00:14:48,220
-200 metres m'han dit, i esperar, seure,
-
-460
-00:14:49,020 --> 00:14:49,300
-esperar,
-
-461
-00:14:49,920 --> 00:14:52,140
-i un cop aparegui l'animal en qüestió,
-
-462
-00:14:52,200 --> 00:14:52,940
-que no em deixen dir quin és,
-
-463
-00:14:54,560 --> 00:14:55,660
-l'apuntaran amb la llanterna
-
-464
-00:14:57,060 --> 00:14:57,520
-i pam!
-
-465
-00:14:59,700 --> 00:15:01,160
-Pobrets, pobrets animalons.
-
-466
-00:15:12,460 --> 00:15:14,520
-doncs ara estem aquí parats
-
-467
-00:15:15,820 --> 00:15:17,060
-esperant, tampoc esperem molta estona
-
-468
-00:15:17,060 --> 00:15:19,340
-ells diuen que estan una hora o dos
-
-469
-00:15:19,340 --> 00:15:20,040
-avui no
-
-470
-00:15:20,800 --> 00:15:22,740
-i res, doncs a veure si
-
-471
-00:15:22,740 --> 00:15:23,600
-apareixen els pajarracos
-
-472
-00:15:24,050 --> 00:15:24,780
-ui, ho he dit
-
-473
-00:15:26,720 --> 00:15:27,160
-pajarracos
-
-474
-00:15:28,820 --> 00:15:30,000
-de moment no hi ha sort
-
-475
-00:15:30,000 --> 00:15:32,400
-però comenten que aquí hi ha senglars
-
-476
-00:15:33,480 --> 00:15:35,380
-mireu aquesta terra remoguda
-
-477
-00:15:35,380 --> 00:15:36,080
-és el típic que fan els
-
-478
-00:15:36,080 --> 00:15:37,270
-senglars també a Catalunya
-
-479
-00:15:38,820 --> 00:15:41,330
-sembla que és un problema internacional
-
-480
-00:15:58,720 --> 00:16:00,780
-No sé que saps res, no hi ha hagut sort,
-
-481
-00:16:01,520 --> 00:16:02,340
-o sí que hi ha hagut sort.
-
-482
-00:16:03,300 --> 00:16:04,880
-Això depèn de com ho miris.
-
-483
-00:16:05,504 --> 00:16:05,980
-Anem a sopar.
-
-484
-00:16:07,020 --> 00:16:07,420
-Pomes.
-
-485
-00:16:08,660 --> 00:16:09,240
-Pomes d'aquí, no?
-
-486
-00:16:09,600 --> 00:16:09,960
-De l'hort.
-
-487
-00:16:11,460 --> 00:16:13,360
-i després aquí tenim
-
-488
-00:16:13,360 --> 00:16:15,320
-un plat, li fiquen espècies
-
-489
-00:16:15,320 --> 00:16:16,870
-i sal a la fruita
-
-490
-00:16:17,040 --> 00:16:18,020
-però bueno, part de
-
-491
-00:16:18,020 --> 00:16:19,340
-la poma i la mandarina
-
-492
-00:16:19,340 --> 00:16:20,660
-ja guaiada
-
-493
-00:16:21,260 --> 00:16:21,980
-que això ho he vist
-
-494
-00:16:21,980 --> 00:16:23,020
-bastants llocs a l'Índia
-
-495
-00:16:23,940 --> 00:16:25,440
-és una fruita que nosaltres no tenim
-
-496
-00:16:25,440 --> 00:16:27,580
-allà però està bona, a mi m'agrada molt
-
-497
-00:16:44,560 --> 00:16:45,860
-Ha arribat el sopar.
-
-498
-00:16:46,592 --> 00:16:48,220
-M'ha estat parlant moltes coses
-
-499
-00:16:48,840 --> 00:16:49,440
-superinteressants.
-
-500
-00:16:50,400 --> 00:16:51,200
-Aquesta regió
-
-501
-00:16:51,200 --> 00:16:54,280
-d'Aper i Machal
-
-502
-00:16:55,300 --> 00:16:55,900
-Pradeix,
-
-503
-00:16:56,080 --> 00:16:58,100
-que és la regió que va després de
-
-504
-00:16:58,100 --> 00:17:00,180
-Ximla, on he estat
-
-505
-00:17:00,180 --> 00:17:01,200
-caminant els últims dos dies,
-
-506
-00:17:02,144 --> 00:17:04,120
-tenen una cultura especial,
-
-507
-00:17:04,200 --> 00:17:06,120
-són hindús, però una cultura
-
-508
-00:17:06,120 --> 00:17:08,220
-i una tradició diferent,
-
-509
-00:17:08,220 --> 00:17:10,280
-especial, m'ha explicat moltes coses
-
-510
-00:17:10,280 --> 00:17:10,660
-m
-
-511
-00:17:11,456 --> 00:17:12,020
-'ha ensenyat vídeos
-
-512
-00:17:12,360 --> 00:17:14,120
-i bueno, ara no us puc explicar tot
-
-513
-00:17:14,120 --> 00:17:15,420
-de la religió en parlarem
-
-514
-00:17:15,800 --> 00:17:17,280
-perquè no he parlat encara de l'hinduisme
-
-515
-00:17:17,280 --> 00:17:18,620
-en parlarem a partir de
-
-516
-00:17:18,620 --> 00:17:19,460
-demà perquè m'han passat
-
-517
-00:17:19,460 --> 00:17:21,640
-ubicació de temples molt guais que tinc
-
-518
-00:17:21,640 --> 00:17:23,020
-a la meva ruta, això serà
-
-519
-00:17:23,020 --> 00:17:23,700
-molt interessant també
-
-520
-00:17:24,140 --> 00:17:25,320
-i bueno, una cosa que
-
-521
-00:17:25,320 --> 00:17:25,860
-sí que us vull explicar
-
-522
-00:17:25,860 --> 00:17:27,460
-és que segons
-
-523
-00:17:28,300 --> 00:17:29,740
-la tradició d'aquesta
-
-524
-00:17:29,740 --> 00:17:30,400
-regió, com us dic
-
-525
-00:17:31,808 --> 00:17:32,880
-ells poden menjar
-
-526
-00:17:32,880 --> 00:17:34,980
-pollastre, ous
-
-527
-00:17:36,864 --> 00:17:37,400
-altres tipus
-
-528
-00:17:37,400 --> 00:17:39,500
-de carn i tal, però no poden
-
-529
-00:17:39,650 --> 00:17:41,360
-entrar-la en aquesta sala.
-
-530
-00:17:41,760 --> 00:17:42,360
-Aquesta sala, que és
-
-531
-00:17:42,360 --> 00:17:43,080
-com l'especial menjador
-
-532
-00:17:43,200 --> 00:17:45,260
-amb la cuina al costat, no poden
-
-533
-00:17:45,260 --> 00:17:45,760
-entrar-la aquí.
-
-534
-00:17:46,960 --> 00:17:47,300
-Aquí només
-
-535
-00:17:47,300 --> 00:17:49,360
-poden entrar maton, que és el
-
-536
-00:17:49,360 --> 00:17:51,080
-chai barra cabrit.
-
-537
-00:17:53,500 --> 00:17:53,980
-Super curiós.
-
-538
-00:17:54,020 --> 00:17:55,180
-Llavors, ells poden menjar ous
-
-539
-00:17:55,450 --> 00:17:55,800
-fora
-
-540
-00:17:56,540 --> 00:17:57,220
-i després han de rentar
-
-541
-00:17:57,220 --> 00:17:57,740
-totes les mans,
-
-542
-00:17:57,820 --> 00:17:58,090
-tot l'utensili,
-
-543
-00:17:58,260 --> 00:17:59,440
-per abans d'entrar aquí.
-
-544
-00:17:59,950 --> 00:18:01,240
-I es veu que això només passa
-
-545
-00:18:01,240 --> 00:18:02,368
-en aquesta regió de l'Índia.
-
-546
-00:18:02,600 --> 00:18:03,000
-Molt curiós.
-
-547
-00:18:03,940 --> 00:18:05,420
-Bueno, doncs vaig a provar això
-
-548
-00:18:05,420 --> 00:18:06,700
-i quan acabi us dic que
-
-549
-00:18:06,700 --> 00:18:07,620
-si m'ha agradat o què,
-
-550
-00:18:07,720 --> 00:18:08,480
-què tal.
-
-551
-00:18:36,192 --> 00:18:37,180
-Aquesta és la meva habitació.
-
-552
-00:18:38,920 --> 00:18:40,660
-Un luxe, molt bé, el llit.
-
-553
-00:18:40,820 --> 00:18:41,780
-És d'orelló,
-
-554
-00:18:43,080 --> 00:18:45,660
-però a mi ja m'agrada així d'orelló i m
-
-555
-00:18:45,660 --> 00:18:47,350
-'han donat aquí dos mantes ben grosses.
-
-556
-00:18:49,240 --> 00:18:50,780
-Buà, lo bé que s'estava
-
-557
-00:18:50,780 --> 00:18:52,840
-allà al menjador cuina
-
-558
-00:18:53,680 --> 00:18:55,020
-i aquí la rasca que fot.
-
-559
-00:18:55,730 --> 00:18:56,940
-Però bé, sota les mantes
-
-560
-00:18:56,940 --> 00:18:57,940
-estarà bé, estarà bé.
-
-561
-00:18:57,940 --> 00:18:59,340
-i em posaré això, posaré
-
-562
-00:18:59,340 --> 00:19:00,280
-això per protegir-me
-
-563
-00:19:00,280 --> 00:19:01,820
-que no se me'n vagi la calor
-
-564
-00:19:01,820 --> 00:19:02,760
-del cap
-
-565
-00:19:05,000 --> 00:19:06,220
-molt interessant i molt guai
-
-566
-00:19:06,220 --> 00:19:08,140
-amb altres famílies que m'he quedat
-
-567
-00:19:08,140 --> 00:19:09,000
-o gent que m'he quedat
-
-568
-00:19:09,000 --> 00:19:09,830
-no hi ha tanta conversa
-
-569
-00:19:10,630 --> 00:19:12,120
-potser perquè és gent que no és
-
-570
-00:19:12,120 --> 00:19:14,080
-de la meva edat i tal, aquests eren
-
-571
-00:19:14,080 --> 00:19:16,180
-bueno, el noi aquest amb el que parlava
-
-572
-00:19:16,180 --> 00:19:17,800
-més anglès tenia 29 anys
-
-573
-00:19:17,800 --> 00:19:18,980
-però bueno, més o menys
-
-574
-00:19:22,140 --> 00:19:23,500
-llavors bueno, ha estat guai fins ara
-
-575
-00:19:23,500 --> 00:19:24,780
-són les 10 i mitja,
-
-576
-00:19:25,360 --> 00:19:25,800
-és tard
-
-577
-00:19:26,020 --> 00:19:27,480
-El sol se n'anava a les
-
-578
-00:19:27,480 --> 00:19:28,440
-cinc i pico des d'aleshores,
-
-579
-00:19:28,460 --> 00:19:30,240
-hem estat allà xerrant bastant.
-
-580
-00:19:31,456 --> 00:19:32,680
-Avui 26 quilòmetres,
-
-581
-00:19:32,720 --> 00:19:34,460
-1.100 metres de desnivell positiu,
-
-582
-00:19:36,000 --> 00:19:36,930
-un refresc,
-
-583
-00:19:38,940 --> 00:19:39,800
-i m'he gastat, ostres
-
-584
-00:19:39,800 --> 00:19:41,420
-mira, de dormir zero,
-
-585
-00:19:42,496 --> 00:19:44,780
-dos euros, posa-li dos euros en trenta.
-
-586
-00:19:45,820 --> 00:19:46,260
-Avui,
-
-587
-00:19:46,320 --> 00:19:47,860
-és que el dinar a 90 cèntims
-
-588
-00:19:47,860 --> 00:19:48,880
-ha sigut el rècord mundial,
-
-589
-00:19:49,000 --> 00:19:49,120
+327
+00:10:58,840 --> 00:10:59,900
+celebrem el Nadal.
+
+328
+00:10:59,900 --> 00:11:02,760
+És la meva primera vegada
+
+329
+00:11:02,760 --> 00:11:05,140
+aquí a l'Himachal Pradesh,
+
+330
+00:11:06,176 --> 00:11:08,080
+quina és la cosa que m'agradaria
+
+331
+00:11:08,080 --> 00:11:09,520
+recomanar d'aquesta zona?
+
+332
+00:11:10,540 --> 00:11:13,040
+La cosa més famosa a l'Himachal
+
+333
+00:11:13,040 --> 00:11:17,320
+Pradesh és l'Himachal Cedro,
+
+334
+00:11:18,560 --> 00:11:19,070
+que és molt famosa.
+
+335
+00:11:20,600 --> 00:11:21,280
+Què?
+
+336
+00:11:21,280 --> 00:11:22,360
+¿Qué es esto?
+
+337
+00:11:23,020 --> 00:11:23,290
+¿Qué es esto?
+
+338
+00:11:23,940 --> 00:11:24,600
+¿De què es creado?
+
+339
+00:11:24,760 --> 00:11:26,990
+Es creado de gallina,
+
+340
+00:11:27,320 --> 00:11:28,040
+solo de gallina,
+
+341
+00:11:28,120 --> 00:11:30,440
+y está rellenado de algo que
+
+342
+00:11:30,944 --> 00:11:32,540
+podemos decir que es
+
+343
+00:11:32,540 --> 00:11:34,640
+vegetariano y no vegetariano.
+
+344
+00:11:34,720 --> 00:11:36,100
+Así que irás 2 o 4
+
+345
+00:11:36,100 --> 00:11:38,450
+kilómetros al frente y podrás
+
+346
+00:11:38,790 --> 00:11:40,940
+conseguir un hotel allí y
+
+347
+00:11:40,940 --> 00:11:42,640
+poder comer gallinas allí.
+
+348
+00:11:43,880 --> 00:11:44,400
+OK,
+
+349
+00:11:44,500 --> 00:11:45,700
+lo escribiré,
+
+350
+00:11:46,020 --> 00:11:47,130
+porque es una palabra difícil,
+
+351
+00:11:47,220 --> 00:11:48,060
+pero bueno,
+
+352
+00:11:48,340 --> 00:11:48,660
+muchas gracias.
+
+353
+00:11:49,060 --> 00:11:49,580
+Muchas gracias.
+
+354
+00:11:50,432 --> 00:11:52,440
+Hem seguit parlant amb el Riquid,
+
+355
+00:11:52,580 --> 00:11:53,480
+o algú així,
+
+356
+00:11:53,940 --> 00:11:55,360
+després de gravar el vídeo,
+
+357
+00:11:56,460 --> 00:11:57,780
+i m'ha dit que ell viu
+
+358
+00:11:58,820 --> 00:12:00,960
+a 2,7 quilòmetres d'aquí i m'ha
+
+359
+00:12:00,960 --> 00:12:02,440
+convidat a casa seva a passar la nit.
+
+360
+00:12:03,820 --> 00:12:05,120
+M'he dignat,
+
+361
+00:12:05,120 --> 00:12:05,820
+aquesta vegada sí,
+
+362
+00:12:05,920 --> 00:12:07,900
+a obrir el mapa per
+
+363
+00:12:07,904 --> 00:12:08,680
+veure on està el poble.
+
+364
+00:12:08,700 --> 00:12:10,780
+El poble està literalment al punt més alt
+
+365
+00:12:11,000 --> 00:12:12,300
+del port que porto
+
+366
+00:12:12,300 --> 00:12:13,100
+pujant tot el dia d'avui.
+
+367
+00:12:14,400 --> 00:12:16,140
+15-40.000 metres d'esnit
+
+368
+00:12:16,140 --> 00:12:18,880
+positiu i 21 quilòmetres.
+
+369
+00:12:18,880 --> 00:12:21,020
+això vol dir que si anés a casa
+
+370
+00:12:21,020 --> 00:12:22,460
+seva faria una etapa curta,
+
+371
+00:12:22,480 --> 00:12:23,660
+avui caminaria poc,
+
+372
+00:12:23,720 --> 00:12:23,940
+però
+
+373
+00:12:25,440 --> 00:12:26,040
+crec que val la pena,
+
+374
+00:12:26,100 --> 00:12:27,420
+perquè és un lloc tan únic.
+
+375
+00:12:28,250 --> 00:12:31,900
+Estem a 2.600 o alguna cosa així,
+
+376
+00:12:31,920 --> 00:12:32,520
+estem molt alts,
+
+377
+00:12:32,870 --> 00:12:34,700
+d'altura un lloc és al
+
+378
+00:12:34,700 --> 00:12:36,220
+punt més alt del port,
+
+379
+00:12:36,320 --> 00:12:37,640
+i ell diu que viu enmig del bosc
+
+380
+00:12:37,640 --> 00:12:40,240
+envoltat d'arbres fruiters de poma,
+
+381
+00:12:40,340 --> 00:12:42,440
+perquè aquí la majoria de gent
+
+382
+00:12:42,440 --> 00:12:44,140
+es dedica al cultiu de la poma.
+
+383
+00:12:44,140 --> 00:12:45,920
+Home, que pitas!
+
+384
+00:12:47,680 --> 00:12:49,100
+Doncs sí, sí, crec que...
+
+385
+00:12:50,280 --> 00:12:50,800
+crec que m'hi quedaré.
+
+386
+00:12:50,880 --> 00:12:52,380
+Encara queda tres quarts
+
+387
+00:12:52,380 --> 00:12:53,140
+d'hora o així per arribar.
+
+388
+00:12:54,420 --> 00:12:55,820
+Bueno, acabo literalment
+
+389
+00:12:55,820 --> 00:12:56,660
+d'arribar al port
+
+390
+00:12:57,180 --> 00:12:58,280
+i el paisatge a l'altra
+
+391
+00:12:58,280 --> 00:12:59,160
+banda és molt diferent.
+
+392
+00:12:59,200 --> 00:13:00,600
+Aquí tenim el Rajit esperant-nos.
+
+393
+00:13:01,160 --> 00:13:02,060
+Hello, hello.
+
+394
+00:13:03,340 --> 00:13:05,180
+Very different this side of the port.
+
+395
+00:13:05,860 --> 00:13:06,600
+Veiem molta neu.
+
+396
+00:13:06,800 --> 00:13:07,660
+This peak is called Cooper Peak.
+
+397
+00:13:07,904 --> 00:13:08,500
+Cooper Peak.
+
+398
+00:13:08,620 --> 00:13:09,480
+Cooper Peak, this peak.
+
+399
+00:13:09,480 --> 00:13:18,340
+El punt més alt d'aquesta zona, uau!
+
+400
+00:13:27,900 --> 00:13:30,880
+Es veuen unes muntanyotes allà al fons?
+
+401
+00:13:31,904 --> 00:13:32,640
+Ostres tu!
+
+402
+00:13:34,110 --> 00:13:35,020
+Quines muntanyes, eh?
+
+403
+00:13:35,410 --> 00:13:36,380
+I això que avui està el
+
+404
+00:13:36,380 --> 00:13:37,150
+dia una mica ennuvolat,
+
+405
+00:13:37,300 --> 00:13:37,380
 eh?
 
+406
+00:13:38,480 --> 00:13:39,620
+el noi aquest m'ha dit que
+
+407
+00:13:39,620 --> 00:13:40,320
+està esperant el seu cosí
+
+408
+00:13:40,360 --> 00:13:41,480
+però que ell en realitat viu
+
+409
+00:13:41,480 --> 00:13:42,800
+dos quilòmetres més enllà
+
+410
+00:13:42,800 --> 00:13:44,380
+per tant, doncs camino
+
+411
+00:13:44,380 --> 00:13:46,740
+ja que estic, està a la meva ruta
+
+412
+00:13:47,296 --> 00:13:48,380
+camino i ens veiem
+
+413
+00:13:49,720 --> 00:13:50,480
+per allà que ha de ser
+
+414
+00:14:10,540 --> 00:14:12,140
+D'acord, doncs casa del noi aquest està
+
+415
+00:14:12,140 --> 00:14:13,640
+en aquesta intersecció,
+
+416
+00:14:13,660 --> 00:14:14,880
+uns una mica cap aquí
+
+417
+00:14:14,880 --> 00:14:18,200
+i diu que em porta amb moto, 500 metres
+
+418
+00:14:19,500 --> 00:14:20,940
+i he parat el track aquí
+
+419
+00:14:20,940 --> 00:14:22,840
+per tant demà començaré des d'aquí i
+
+420
+00:14:22,850 --> 00:14:24,120
+seguiré per la carretera cap a baix
+
+421
+00:14:24,320 --> 00:14:25,920
+molt més fred aquesta vessant
+
+422
+00:14:25,920 --> 00:14:26,880
+de la muntanya que l'altra
+
+423
+00:14:32,256 --> 00:14:32,620
+doncs ja està
+
+424
+00:14:32,710 --> 00:14:34,880
+l'últim tram l'he fet caminant perquè
+
+425
+00:14:34,880 --> 00:14:36,320
+la carretera estava molt malestat
+
+426
+00:14:37,120 --> 00:14:38,050
+doncs tot això són arbres
+
+427
+00:14:38,100 --> 00:14:40,420
+de pomers, no?
+
+428
+00:14:41,728 --> 00:14:41,980
+Molt bé
+
+429
+00:14:43,280 --> 00:14:43,940
+Molt bé
+
+430
+00:14:43,940 --> 00:14:45,560
+A veure què tal aquesta família
+
+431
+00:14:45,770 --> 00:14:46,560
+Espero que bé
+
+432
+00:14:52,540 --> 00:14:54,300
+Bueno, bones vistes té la casa aquesta
+
+433
+00:14:54,920 --> 00:14:55,480
+Brutals, eh?
+
+434
+00:14:56,000 --> 00:14:57,520
+M'han dit que si vull anar a caçar meis
+
+435
+00:14:57,520 --> 00:14:58,940
+You will go hunting now
+
+436
+00:14:58,940 --> 00:15:00,380
+this animal, eh?
+
+437
+00:15:01,160 --> 00:15:02,880
+I never hunt in my life
+
+438
+00:15:02,880 --> 00:15:03,420
+Bueno,
+
+439
+00:15:04,440 --> 00:15:05,460
+aquest anirà a caçar
+
+440
+00:15:05,460 --> 00:15:07,120
+jo dic que no, que no, no els acompanyo
+
+441
+00:15:07,200 --> 00:15:08,040
+jo això a la casa, no
+
+442
+00:15:10,180 --> 00:15:11,460
+Hello, la mare i el pare
+
+443
+00:15:12,480 --> 00:15:13,580
+Hola, thank you very much
+
+444
+00:15:13,580 --> 00:15:13,980
+for inviting
+
+445
+00:15:15,080 --> 00:15:16,740
+Bueno, estem aquí xerrant a la
+
+446
+00:15:17,560 --> 00:15:18,200
+sala principal
+
+447
+00:15:19,260 --> 00:15:20,420
+hem parlat de Yeoparts
+
+448
+00:15:20,860 --> 00:15:22,860
+i m'han portat ara aquest plat
+
+449
+00:15:23,560 --> 00:15:24,540
+que no sé el nom, però
+
+450
+00:15:24,540 --> 00:15:25,360
+bueno, m'han explicat
+
+451
+00:15:25,360 --> 00:15:25,720
+que és
+
+452
+00:15:27,300 --> 00:15:28,200
+no et diré el que
+
+453
+00:15:28,200 --> 00:15:29,180
+porta, però bueno, és un
+
+454
+00:15:29,180 --> 00:15:31,220
+embotit de cabra, no sé
+
+455
+00:15:31,220 --> 00:15:33,360
+gout, sí, vindria a ser
+
+456
+00:15:33,360 --> 00:15:33,520
+una
+
+457
+00:15:34,500 --> 00:15:35,380
+intestí, una
+
+458
+00:15:35,380 --> 00:15:38,160
+una salsitxa, una morcilla
+
+459
+00:15:38,160 --> 00:15:40,020
+de cabra
+
+460
+00:15:40,020 --> 00:15:41,920
+i és especial d'àper
+
+461
+00:15:42,760 --> 00:15:43,600
+ximbla, o sigui
+
+462
+00:15:43,620 --> 00:15:46,040
+només de la zona a voltant de ximbla
+
+463
+00:15:46,040 --> 00:15:47,540
+tan alta, bueno, total
+
+464
+00:15:47,920 --> 00:15:48,980
+anem a provar-ho
+
+465
+00:15:52,110 --> 00:15:53,880
+sí, és com una morcilla o com una
+
+466
+00:15:53,880 --> 00:15:55,840
+botifarra negra, té un sabor
+
+467
+00:15:55,840 --> 00:15:56,580
+una mica diferent
+
+468
+00:15:58,528 --> 00:15:59,700
+pel que no és el porc, però
+
+469
+00:15:59,830 --> 00:16:00,500
+està bé,
+
+470
+00:16:01,040 --> 00:16:02,000
+està bé, és molt
+
+471
+00:16:02,000 --> 00:16:03,120
+això, no m'ho acabo ni de cony
+
+472
+00:16:03,900 --> 00:16:04,760
+està bé, very good
+
+473
+00:16:04,840 --> 00:16:05,240
+al
+
+474
+00:16:05,856 --> 00:16:07,740
+final sí que m'apunto el pla de la caça
+
+475
+00:16:08,900 --> 00:16:10,140
+jo no estic d'acord
+
+476
+00:16:10,140 --> 00:16:10,940
+amb el tema de la caça,
+
+477
+00:16:10,980 --> 00:16:11,840
+encara que entenc que
+
+478
+00:16:12,608 --> 00:16:14,260
+és necessari per determinades coses
+
+479
+00:16:14,260 --> 00:16:14,600
+però
+
+480
+00:16:17,000 --> 00:16:17,720
+és pensat
+
+481
+00:16:17,720 --> 00:16:19,400
+encara que no estiguis d'acord
+
+482
+00:16:19,400 --> 00:16:21,080
+és una cosa que potser
+
+483
+00:16:21,080 --> 00:16:21,940
+no fas mai més en la vida
+
+484
+00:16:21,940 --> 00:16:23,060
+això d'acompanyar gent a caçar
+
+485
+00:16:23,160 --> 00:16:24,620
+m'han dit que no gravi
+
+486
+00:16:26,460 --> 00:16:27,300
+ni l'arma
+
+487
+00:16:28,560 --> 00:16:28,920
+ni
+
+488
+00:16:29,740 --> 00:16:30,460
+l'animal
+
+489
+00:16:30,460 --> 00:16:33,280
+que cacin, o no cacin,
+
+490
+00:16:33,280 --> 00:16:34,440
+perquè això a vegades va com va,
+
+491
+00:16:34,480 --> 00:16:35,310
+a vegades no troben.
+
+492
+00:16:35,936 --> 00:16:37,280
+Llavors el tema consisteix en caminar
+
+493
+00:16:37,280 --> 00:16:39,620
+a res, caminarem 200-300 metres
+
+494
+00:16:39,620 --> 00:16:41,180
+m'han dit, i esperar.
+
+495
+00:16:41,920 --> 00:16:42,580
+Seure, esperar,
+
+496
+00:16:43,392 --> 00:16:45,420
+i un cop aparegui l'animal en qüestió,
+
+497
+00:16:45,440 --> 00:16:46,240
+que no em deixen dir quin és,
+
+498
+00:16:47,872 --> 00:16:48,940
+l'apuntaran amb la llanterna
+
+499
+00:16:50,100 --> 00:16:50,820
+i pam!
+
+500
+00:16:53,040 --> 00:16:53,400
+Pobrets,
+
+501
+00:16:53,560 --> 00:16:54,460
+pobrets animalons.
+
+502
+00:17:05,580 --> 00:17:07,820
+Doncs ara estem aquí parats
+
+503
+00:17:09,140 --> 00:17:09,960
+esperant, tampoc esperem
+
+504
+00:17:09,960 --> 00:17:11,460
+molta estona, ells diuen que estan
+
+505
+00:17:11,500 --> 00:17:13,320
+una hora o dos, avui no
+
+506
+00:17:14,060 --> 00:17:14,870
+i res, doncs
+
+507
+00:17:15,200 --> 00:17:17,080
+a veure si apareixen els pajarracos
+
+508
+00:17:17,280 --> 00:17:18,040
+ui, ho he dit
+
+509
+00:17:20,020 --> 00:17:20,440
+pajarracos
+
+510
+00:17:22,100 --> 00:17:23,280
+De moment no hi ha sort
+
+511
+00:17:24,160 --> 00:17:25,700
+però comenten que aquí hi ha sanglars
+
+512
+00:17:26,860 --> 00:17:27,440
+mireu aquesta
+
+513
+00:17:27,520 --> 00:17:28,820
+terra remoguda, és el
+
+514
+00:17:28,820 --> 00:17:29,660
+que fan els sanglars
+
+515
+00:17:29,660 --> 00:17:30,770
+també a Catalunya,
+
+516
+00:17:32,180 --> 00:17:33,480
+doncs sembla que és un problema
+
+517
+00:17:34,220 --> 00:17:34,600
+internacional.
+
+518
+00:17:52,460 --> 00:17:53,240
+No sé què saps, res,
+
+519
+00:17:53,350 --> 00:17:54,080
+no hi ha hagut sort,
+
+520
+00:17:54,820 --> 00:17:55,640
+o sí que hi ha hagut sort.
+
+521
+00:17:56,640 --> 00:17:58,160
+Això depèn de com ho miris.
+
+522
+00:17:58,656 --> 00:17:59,260
+Anem a sopar.
+
+523
+00:18:00,300 --> 00:18:00,740
+pomes
+
+524
+00:18:01,960 --> 00:18:02,540
+pomes d'aquí, no?
+
+525
+00:18:02,880 --> 00:18:04,100
+de l'hort, from this order
+
+526
+00:18:04,100 --> 00:18:07,060
+i després aquí tenim un plat
+
+527
+00:18:07,540 --> 00:18:09,100
+li fiquen espècies i sal
+
+528
+00:18:09,100 --> 00:18:10,260
+a la fruita
+
+529
+00:18:10,320 --> 00:18:11,300
+però bueno, part de
+
+530
+00:18:11,300 --> 00:18:12,620
+la poma i la mandarina
+
+531
+00:18:12,620 --> 00:18:13,940
+ja guallava
+
+532
+00:18:14,688 --> 00:18:15,280
+que això ho he vist
+
+533
+00:18:15,280 --> 00:18:16,300
+bastants llocs a l'Índia
+
+534
+00:18:17,260 --> 00:18:19,040
+és una fruita que nosaltres no tenim allà
+
+535
+00:18:19,040 --> 00:18:20,880
+però està bona, a mi m'agrada molt
+
+536
+00:18:37,800 --> 00:18:39,160
+Ha arribat el sopar
+
+537
+00:18:39,460 --> 00:18:41,500
+Bueno, m'ha estat parlant moltes coses
+
+538
+00:18:41,500 --> 00:18:42,660
+superinteressants
+
+539
+00:18:42,660 --> 00:18:44,440
+Aquesta regió
+
+540
+00:18:44,440 --> 00:18:47,520
+d'Aper i Machal
+
+541
+00:18:48,560 --> 00:18:49,200
+Pradeix
+
+542
+00:18:49,200 --> 00:18:51,140
+que és la regió que va després
+
+543
+00:18:51,140 --> 00:18:51,880
+de Shimla
+
+544
+00:18:52,880 --> 00:18:54,480
+on he estat caminant els últims dos dies
+
+545
+00:18:55,456 --> 00:18:56,980
+Tenen una cultura
+
+546
+00:18:56,980 --> 00:18:58,220
+especial, són hindús, però
+
+547
+00:18:58,220 --> 00:19:00,500
+una cultura i una tradició
+
+548
+00:19:00,500 --> 00:19:01,820
+diferent, especial
+
+549
+00:19:02,110 --> 00:19:03,600
+m'ha explicat moltes coses
+
+550
+00:19:03,600 --> 00:19:04,000
+m
+
+551
+00:19:04,736 --> 00:19:05,320
+'ha ensenyat vídeos
+
+552
+00:19:05,710 --> 00:19:07,400
+i bueno, ara no us puc explicar tot
+
+553
+00:19:07,400 --> 00:19:08,740
+de la religió en parlarem
+
+554
+00:19:09,420 --> 00:19:10,580
+perquè no he parlat encara de l'hinduisme
+
+555
+00:19:10,580 --> 00:19:11,920
+en parlarem a partir de
+
+556
+00:19:11,920 --> 00:19:12,760
+demà perquè m'han passat
+
+557
+00:19:12,760 --> 00:19:13,920
+ubicació de temples molt
+
+558
+00:19:13,920 --> 00:19:15,640
+guais que tinc a la meva ruta
+
+559
+00:19:15,640 --> 00:19:17,000
+això serà molt interessant també
+
+560
+00:19:17,440 --> 00:19:18,620
+i bueno, una cosa que
+
+561
+00:19:18,620 --> 00:19:19,220
+sí que us vull explicar
+
+562
+00:19:19,220 --> 00:19:20,630
+és que segons
+
+563
+00:19:21,600 --> 00:19:23,260
+la tradició d'aquesta regió
+
+564
+00:19:23,260 --> 00:19:23,700
+com us dic
+
+565
+00:19:25,408 --> 00:19:27,060
+ells poden menjar pollastre
+
+566
+00:19:27,780 --> 00:19:28,220
+ous,
+
+567
+00:19:30,176 --> 00:19:30,900
+altres tipus de
+
+568
+00:19:31,540 --> 00:19:32,760
+carn i tal, però no poden
+
+569
+00:19:32,930 --> 00:19:34,660
+entrar-la en aquesta sala.
+
+570
+00:19:35,072 --> 00:19:35,480
+Aquesta sala,
+
+571
+00:19:35,540 --> 00:19:36,020
+que és com una espècie
+
+572
+00:19:36,020 --> 00:19:37,340
+de menjador amb la cuina
+
+573
+00:19:37,360 --> 00:19:39,060
+al costat, no poden entrar-la aquí.
+
+574
+00:19:40,256 --> 00:19:41,180
+Aquí només poden entrar
+
+575
+00:19:41,660 --> 00:19:43,190
+maton, que és el chai
+
+576
+00:19:43,200 --> 00:19:44,360
+barra cabrit.
+
+577
+00:19:46,816 --> 00:19:47,280
+Super curiós.
+
+578
+00:19:47,340 --> 00:19:49,100
+Llavors, ells poden menjar ous fora
+
+579
+00:19:49,840 --> 00:19:51,020
+i després han de rentar totes les mans,
+
+580
+00:19:51,080 --> 00:19:51,440
+tot l'utensili
+
+581
+00:19:51,480 --> 00:19:52,720
+per abans d'entrar aquí.
+
+582
+00:19:53,180 --> 00:19:54,220
+I es veu que això només
+
+583
+00:19:54,220 --> 00:19:55,320
+passa en aquesta regió
+
+584
+00:19:55,320 --> 00:19:55,680
+de l'Índia.
+
+585
+00:19:55,800 --> 00:19:56,300
+Molt curiós.
+
+586
+00:19:57,340 --> 00:19:57,720
+Bueno,
+
+587
+00:19:57,720 --> 00:19:59,200
+doncs vaig a provar això i quan
+
+588
+00:19:59,200 --> 00:20:00,920
+acabi us dic si m'ha agradat o què,
+
+589
+00:20:01,020 --> 00:20:01,720
+què tal.
+
 590
-00:19:49,568 --> 00:19:49,960
-Rècord mundial.
+00:20:29,440 --> 00:20:30,410
+aquesta és la meva habitació
 
 591
-00:19:50,400 --> 00:19:52,980
-Sí, i un cafè i tal.
+00:20:32,220 --> 00:20:32,660
+un luxe
 
 592
-00:19:53,600 --> 00:19:56,220
-I he parlat amb cinc persones avui,
+00:20:32,660 --> 00:20:33,980
+molt bé el llit
 
 593
-00:19:56,290 --> 00:19:56,560
-posa-l'hi,
+00:20:33,980 --> 00:20:34,920
+és d'orello
 
 594
-00:19:56,600 --> 00:19:57,040
-perquè...
+00:20:36,360 --> 00:20:38,420
+però a mi ja m'agrada així d'orello
 
 595
-00:19:58,540 --> 00:20:00,620
-M'han dit que parla una llengua,
+00:20:38,420 --> 00:20:40,650
+i m'han donat aquí dos mantes ben grosses
 
 596
-00:20:00,620 --> 00:20:02,040
-ells,
+00:20:41,680 --> 00:20:42,020
+buà
 
 597
-00:20:02,040 --> 00:20:02,680
-a part de l'hindi,
+00:20:43,180 --> 00:20:44,660
+lo bé que s'estava allà
 
 598
-00:20:02,840 --> 00:20:03,980
-entre ells parlen hindi,
+00:20:44,660 --> 00:20:46,140
+al menjador cuina
 
 599
-00:20:04,080 --> 00:20:06,360
-però amb la iaia parlen l'idioma
+00:20:46,980 --> 00:20:48,320
+i aquí la rasca que fot
 
 600
-00:20:06,360 --> 00:20:07,400
-local que no recordo el nom.
+00:20:49,020 --> 00:20:50,860
+però bé, sota les mantes estarà bé
 
 601
-00:20:08,380 --> 00:20:09,600
-I entre ells també la saben parlar.
+00:20:50,860 --> 00:20:51,960
+i em posaré això
 
 602
-00:20:09,700 --> 00:20:11,240
-És una llengua que no té forma escrita,
+00:20:52,512 --> 00:20:54,440
+per protegir-me que no se me vagi
 
 603
-00:20:11,300 --> 00:20:12,120
-només té forma oral,
+00:20:54,440 --> 00:20:56,060
+la calor del cap
 
 604
-00:20:12,160 --> 00:20:13,400
-i és la llengua d'aquí.
+00:20:58,336 --> 00:20:58,760
+molt interessant
 
 605
-00:20:14,120 --> 00:20:15,300
-N'hi ha moltes d'aquestes a l'Índia.
+00:20:58,760 --> 00:21:00,840
+i molt guai, amb altres famílies
 
 606
-00:20:15,380 --> 00:20:17,420
-La majoria de llocs tenen l
+00:21:00,840 --> 00:21:02,280
+que m'he quedat o gent que m'he quedat
 
 607
-00:20:17,420 --> 00:20:18,860
-'indi com a llengua principal
+00:21:02,280 --> 00:21:03,160
+no hi ha tanta conversa,
 
 608
-00:20:18,860 --> 00:20:20,660
-i després parlen una llengua seva.
+00:21:04,096 --> 00:21:04,480
+potser perquè
 
 609
-00:20:22,010 --> 00:20:22,760
-Molt bé, tu.
+00:21:04,610 --> 00:21:05,960
+és gent que no és de la meva edat
 
 610
-00:20:23,264 --> 00:20:24,640
-Doncs genial.
+00:21:06,800 --> 00:21:07,720
+aquests eren, bueno
 
 611
-00:20:25,536 --> 00:20:26,060
-Vaig a dormir
+00:21:08,360 --> 00:21:09,040
+el noi aquest amb el
 
 612
-00:20:26,060 --> 00:20:26,880
-i
+00:21:09,040 --> 00:21:09,940
+que parlava més anglès
 
 613
-00:20:27,520 --> 00:20:30,800
-demà una mica d'immersió religiosa
+00:21:09,940 --> 00:21:12,280
+tenia 29 anys, però bueno, més o menys
 
 614
-00:20:31,240 --> 00:20:33,900
-a un o dos temples hindús.
+00:21:15,460 --> 00:21:16,540
+llavors, bueno, ha estat guai
 
 615
-00:20:34,040 --> 00:20:34,460
+00:21:16,540 --> 00:21:18,060
+fins ara, són les 10 i mitja
+
+616
+00:21:18,060 --> 00:21:20,620
+és tard, el sol s'anava
+
+617
+00:21:20,620 --> 00:21:21,420
+a les 5 i pico des d
+
+618
+00:21:21,420 --> 00:21:22,370
+'aleshores, hem estat allà
+
+619
+00:21:22,944 --> 00:21:23,520
+xerrant bastant
+
+620
+00:21:24,736 --> 00:21:25,980
+avui 26 quilòmetres
+
+621
+00:21:25,980 --> 00:21:27,760
+1.100 metres de desnivell positiu
+
+622
+00:21:30,460 --> 00:21:31,340
+un refresc
+
+623
+00:21:32,280 --> 00:21:33,260
+i m'he gastat, ostres mira
+
+624
+00:21:33,260 --> 00:21:34,720
+de dormir zero
+
+625
+00:21:35,808 --> 00:21:37,900
+dos euros, posa-li dos euros en 30
+
+626
+00:21:39,100 --> 00:21:39,540
+avui
+
+627
+00:21:39,540 --> 00:21:40,780
+és que el dinar de 90
+
+628
+00:21:40,780 --> 00:21:41,860
+cèntims ha sigut el rècord
+
+629
+00:21:41,860 --> 00:21:43,300
+mundial, eh, rècord mundial
+
+630
+00:21:43,740 --> 00:21:45,860
+sí, i un cafè
+
+631
+00:21:45,860 --> 00:21:47,740
+i tal, val, i he parlat
+
+632
+00:21:47,740 --> 00:21:49,820
+amb cinc persones, avui posa-li
+
+633
+00:21:49,820 --> 00:21:50,020
+perquè
+
+634
+00:21:51,160 --> 00:21:53,880
+M'han dit que parla una llengua
+
+635
+00:21:54,920 --> 00:21:55,960
+ells, a part de l'indi
+
+636
+00:21:56,540 --> 00:21:58,080
+entre ells parlen indi, però amb la iaia
+
+637
+00:21:59,072 --> 00:21:59,900
+parlen l'idioma local
+
+638
+00:21:59,900 --> 00:22:00,660
+que no recordo el nom
+
+639
+00:22:01,320 --> 00:22:02,900
+i entre ells també la saben parlar
+
+640
+00:22:02,900 --> 00:22:04,500
+és una llengua que no té forma escrita,
+
+641
+00:22:04,600 --> 00:22:05,420
+només té forma oral
+
+642
+00:22:05,420 --> 00:22:06,730
+i és la llengua d'aquí
+
+643
+00:22:07,440 --> 00:22:08,600
+n'hi ha moltes d'aquestes a l'Índia
+
+644
+00:22:09,100 --> 00:22:10,720
+la majoria de llocs tenen l
+
+645
+00:22:10,720 --> 00:22:12,130
+'indi com a llengua principal
+
+646
+00:22:12,140 --> 00:22:13,980
+i després parlen una llengua seva
+
+647
+00:22:15,580 --> 00:22:16,060
+Molt bé, tu
+
+648
+00:22:17,080 --> 00:22:17,960
+doncs, genial
+
+649
+00:22:18,848 --> 00:22:19,360
+vaig a dormir
+
+650
+00:22:19,360 --> 00:22:23,400
+i demà una mica d'immersió
+
+651
+00:22:23,400 --> 00:22:27,200
+religiosa a un o dos temples hindús.
+
+652
+00:22:27,320 --> 00:22:27,760
 Un, un.
